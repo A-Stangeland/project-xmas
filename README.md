@@ -2,7 +2,7 @@
 
 Felles planlegging av jula 2026 for begge familiene, i to leide hytter. Her samler vi alt av reise, hytter, måltider, handlelister, pakkelister, program og oppgaver.
 
-**Nettstedet for familien:** [TBD: lenke til nettstedet når det er publisert]
+**Nettstedet for familien:** https://a-stangeland.github.io/project-xmas/
 
 ## Hva finnes her?
 
