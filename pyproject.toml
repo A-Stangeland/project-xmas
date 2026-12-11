@@ -1,0 +1,9 @@
+[project]
+name = "project-xmas"
+version = "0.1.0"
+description = "Felles juleplan 2026 – MkDocs-nettsted for planlegging og koordinering"
+requires-python = ">=3.12"
+dependencies = [
+    "mkdocs-git-revision-date-localized-plugin>=1.8.0",
+    "mkdocs-material>=9.8.2",
+]

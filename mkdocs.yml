@@ -1,0 +1,84 @@
+site_name: Juleplan 2026
+site_description: Felles juleplan for begge familiene – reise, hytter, mat, pakking og program.
+site_url: https://a-stangeland.github.io/project-xmas/
+repo_url: https://github.com/A-Stangeland/project-xmas
+repo_name: project-xmas
+edit_uri: edit/main/docs/
+copyright: Laget med kjærlighet til begge familiene 🎄
+
+theme:
+  name: material
+  language: nb
+  icon:
+    logo: material/pine-tree
+  favicon: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: red
+      accent: green
+      toggle:
+        icon: material/weather-night
+        name: Bytt til mørk modus
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: red
+      accent: green
+      toggle:
+        icon: material/weather-sunny
+        name: Bytt til lys modus
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.action.edit
+    - toc.follow
+
+plugins:
+  - search:
+      lang: ["no"]  # quoted: bare no is YAML boolean false
+  - git-revision-date-localized:
+      type: date
+      locale: nb
+      fallback_to_build_date: true
+      enable_creation_date: false
+      strict: false  # new, uncommitted pages fall back to build date without failing --strict
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Hjem: index.md
+  - Prosjekt:
+      - Mandat: prosjekt/mandat.md
+      - Arbeidsstrømmer: prosjekt/arbeidsstrommer.md
+      - Oppgaver: prosjekt/oppgaver.md
+      - Beslutninger: prosjekt/beslutninger.md
+      - Risiko og åpne spørsmål: prosjekt/risiko.md
+  - Tidsplan:
+      - Nedtelling: tidsplan/nedtelling.md
+      - Program: tidsplan/program.md
+  - Reise: reise.md
+  - Hytter: hytter.md
+  - Mat:
+      - Måltidsplan: mat/maltidsplan.md
+      - Handleliste: mat/handleliste.md
+  - Pakkeliste: pakkeliste.md
