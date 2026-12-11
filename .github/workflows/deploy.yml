@@ -22,7 +22,7 @@ jobs:
         with:
           fetch-depth: 0 # needed for "Sist oppdatert" (git-revision-date plugin)
 
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2 # no floating major tag; pin exact
         with:
           enable-cache: true
 
