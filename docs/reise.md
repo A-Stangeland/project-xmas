@@ -2,6 +2,7 @@
 
 !!! abstract "Kort fortalt"
     - Hvert **reisefølge** har én kontaktperson som bekrefter reiseplanen.
+    - Planlagt ankomst ved Mylla er **tir. 22.12.**, men datoen er ikke bekreftet (R-007). Hjemreisedato kommer.
     - Fyll inn når du drar, hvordan du reiser og når du er fremme, innen **[TBD: frist]**.
     - Trenger du skyss fra stasjon eller flyplass? Si fra, så ordner vi det.
 
@@ -12,8 +13,9 @@
 
 | Reisefølge | Personer | Fra | Avreise | Ankomst | Transport | Skal til | Kontaktperson | Status |
 |---|---|---|---|---|---|---|---|---|
-| [TBD: f.eks. Familie A] | [TBD] | [TBD: by] | [TBD: dato, tid] | [TBD: dato, tid] | Bil | Hytte 1 | [TBD] | ⬜ Ikke startet |
-| [TBD: f.eks. Familie B] | [TBD] | [TBD: by] | [TBD] | [TBD] | Tog + henting | Hytte 2 | [TBD] | ⬜ Ikke startet |
+| Øyen Aas | 3 (kanskje 4) | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 1 | [TBD] | ⬜ Ikke startet |
+| Aleksander og Sunni | 2 | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 1 | [TBD] | ⬜ Ikke startet |
+| Stangeland | 5 | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 2 | [TBD] | ⬜ Ikke startet |
 
 ## Samkjøring og henting
 
@@ -25,4 +27,6 @@
 
 | Reisefølge | Avreise | Transport | Status |
 |---|---|---|---|
-| [TBD] | [TBD] | [TBD] | ⬜ Ikke startet |
+| Øyen Aas | [TBD] | [TBD] | ⬜ Ikke startet |
+| Aleksander og Sunni | [TBD] | [TBD] | ⬜ Ikke startet |
+| Stangeland | [TBD] | [TBD] | ⬜ Ikke startet |

@@ -1,16 +1,20 @@
 # Hytter
 
 !!! abstract "Kort fortalt"
-    - Vi har **to hytter**: Hytte 1 og Hytte 2. Fordelingen er ikke klar ennå: [TBD] (se R-004).
-    - Her ser du **hvem som bor hvor** og hvilket rom du skal sove i.
+    - Vi har **to hytter ved Mylla**: **Hytte 1** for Øyen Aas + Aleksander og Sunni, og **Hytte 2** for Stangeland (B-004).
+    - **Hytte 1 er samlingsstedet**: der lager vi middag og er mest sammen. Hytte 2 er mest til overnatting.
+    - Romfordelingen er ikke klar ennå (T-005).
     - Adresse, nøkkelkode og wifi deles **kun i familiechatten**.
 
 ## Oversikt
 
 | | Hytte 1 | Hytte 2 |
 |---|---|---|
-| **Hvem bor her** | [TBD] | [TBD] |
+| **Hvem bor her** | Øyen Aas (3, kanskje 4) + Aleksander og Sunni | Stangeland (5) |
+| **Antall personer** | 5 (kanskje 6, se R-008) | 5 |
+| **Soverom** | 4 | 3 |
 | **Antall sengeplasser** | [TBD] | [TBD] |
+| **Brukes til** | Middag, samling, overnatting | Mest overnatting |
 | **Avstand mellom hyttene** | [TBD] | |
 | **Innsjekk** | [TBD: tid] | [TBD: tid] |
 | **Utsjekk** | [TBD: tid] | [TBD: tid] |
@@ -20,22 +24,29 @@
 
 ## Hytte 1
 
+Øyen Aas + Aleksander og Sunni · 4 soverom · samlingssted
+
 | Rom | Senger | Hvem sover her |
 |---|---|---|
-| [TBD: f.eks. Soverom 1] | [TBD: f.eks. dobbeltseng] | [TBD] |
-| [TBD] | [TBD] | [TBD] |
+| Soverom 1 | [TBD] | [TBD] |
+| Soverom 2 | [TBD] | [TBD] |
+| Soverom 3 | [TBD] | [TBD] |
+| Soverom 4 | [TBD] | [TBD] |
 
 **Fasiliteter:** [TBD: f.eks. badstue, peis, oppvaskmaskin, barnestol]
 
 ## Hytte 2
 
+Stangeland · 3 soverom · mest til overnatting
+
 | Rom | Senger | Hvem sover her |
 |---|---|---|
-| [TBD] | [TBD] | [TBD] |
-| [TBD] | [TBD] | [TBD] |
+| Soverom 1 | [TBD] | [TBD] |
+| Soverom 2 | [TBD] | [TBD] |
+| Soverom 3 | [TBD] | [TBD] |
 
 **Fasiliteter:** [TBD]
 
 ## Felles møteplass
 
-Felles måltider og aktiviteter holdes i **[TBD: hvilken hytte]**, fordi [TBD: f.eks. størst stue / størst kjøkken].
+Middag og det meste av samværet skjer i **Hytte 1** (B-005).

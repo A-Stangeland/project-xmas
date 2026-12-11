@@ -1,32 +1,35 @@
 # 🎄 Juleplan 2026
 
 !!! abstract "Kort fortalt"
-    - I år feirer begge familiene jul sammen, i **to hytter** på [TBD: sted/område].
-    - Vi er der fra **[TBD: ankomstdato]** til **[TBD: avreisedato]**.
-    - Her finner du alt du trenger: når du skal reise, hvor du skal sove, hva vi spiser, og hva du må ha med.
-    - Spørsmål? Ta det i familiechatten.
+    - I år feirer familiene **Øyen Aas** og **Stangeland** jul sammen, i **to hytter ved Mylla**.
+    - Vi drar etter planen **tir. 22.12.** (ikke bekreftet). Hjemreisedato er ikke bestemt ennå.
+    - **Hytte 1** er der vi lager middag og er mest sammen. **Hytte 2** er først og fremst til å sove.
+    - Her finner du alt du trenger: når du skal reise, hvor du skal sove, hva vi spiser, og hva du må ha med. Spørsmål? Ta det i familiechatten.
 
 ## Nøkkelinfo
 
 | | |
 |---|---|
-| **Hvor** | [TBD: kommune/område] (eksakt adresse deles i familiechatten) |
-| **Når** | [TBD: dato] – [TBD: dato] |
-| **Hytter** | [Hytte 1](hytter.md#hytte-1) og [Hytte 2](hytter.md#hytte-2) |
-| **Antall** | [TBD: antall] personer |
-| **Prosjektledere** | Aleksander og [TBD: navn] |
+| **Hvor** | Mylla (eksakt adresse deles i familiechatten) |
+| **Når** | tir. 22.12. – [TBD: avreisedato] (datoer ikke bekreftet, se R-007) |
+| **Hytte 1** | Øyen Aas + Aleksander og Sunni · 4 soverom · middag og samlingssted |
+| **Hytte 2** | Stangeland · 3 soverom · mest til overnatting |
+| **Antall** | 10 personer (11 hvis én til fra Øyen Aas blir med, se R-008) |
+| **Prosjektledere** | Aleksander og Sunni |
+
+Mer om hyttene: [Hytte 1](hytter.md#hytte-1) · [Hytte 2](hytter.md#hytte-2)
 
 ## Status
 
 | Arbeidsstrøm | Ansvarlig | Status | Kommentar |
 |---|---|---|---|
 | Reise | [TBD] | ⬜ Ikke startet | |
-| Hytter og soveplasser | [TBD] | ⬜ Ikke startet | |
+| Hytter og soveplasser | [TBD] | 🟡 Pågår | Familiene er fordelt (B-004), romfordeling gjenstår |
 | Mat og måltider | [TBD] | ⬜ Ikke startet | |
 | Innkjøp | [TBD] | ⬜ Ikke startet | |
 | Pakking | [TBD] | ⬜ Ikke startet | |
 | Program og aktiviteter | [TBD] | ⬜ Ikke startet | |
-| Kommunikasjon | [TBD] | ⬜ Ikke startet | |
+| Kommunikasjon | [TBD] | 🟡 Pågår | Nøkkelinfo fylt inn (T-001) |
 
 Detaljer: [Arbeidsstrømmer](prosjekt/arbeidsstrommer.md) · [Oppgaver](prosjekt/oppgaver.md)
 

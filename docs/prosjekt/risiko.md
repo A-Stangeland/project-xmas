@@ -18,6 +18,8 @@
 
 | ID | Spørsmål | Hvem må svare | Frist | Status |
 |---|---|---|---|---|
-| R-004 | Hvilken familie bor i hvilken hytte? | Prosjektlederne | [TBD] | ⬜ Ikke startet |
-| R-005 | Hvilke måltider spiser vi felles, og hvilke på hver hytte? | Prosjektlederne | [TBD] | ⬜ Ikke startet |
+| R-004 | Hvilken familie bor i hvilken hytte? | Prosjektlederne | 11.12. | ✅ Ferdig, se B-004 |
+| R-005 | Hvilke måltider spiser vi felles, og hvilke på hver hytte? Middag er felles i Hytte 1 (B-005). Frokost og lunsj er ikke avklart. | Prosjektlederne | [TBD] | 🟡 Pågår |
 | R-006 | Hvilke juletradisjoner er viktige for hver familie? | Begge familier | [TBD] | ⬜ Ikke startet |
+| R-007 | Ankomst 22.12. og hjemreisedato er ikke bekreftet | Prosjektlederne | [TBD] | ⬜ Ikke startet |
+| R-008 | Blir én person til fra Øyen Aas med? Påvirker soveplasser og matmengder. | Øyen Aas | [TBD] | ⬜ Ikke startet |

@@ -1,14 +1,14 @@
 # Mandat
 
 !!! abstract "Kort fortalt"
-    - **Mål:** En rolig, hyggelig og godt koordinert jul for begge familiene i to hytter.
+    - **Mål:** En rolig, hyggelig og godt koordinert jul for familiene Øyen Aas og Stangeland, i to hytter ved Mylla.
     - **Omfang:** Reise, hytter, mat, innkjøp, pakking og program. Budsjett er ikke med.
-    - **Prosjektledere:** Aleksander og [TBD: navn].
+    - **Prosjektledere:** Aleksander og Sunni.
     - **Viktigste frist:** Alt praktisk avklart innen [TBD: dato].
 
 ## Bakgrunn
 
-I år samler vi begge familiene til jul. Vi har leid to hytter, så vi får både fellesskap og litt pusterom. Med mange personer, to hytter og flere reisefølger trenger vi felles oversikt og tydelig ansvar.
+I år samler vi familiene Øyen Aas og Stangeland til jul, til sammen 10 personer (kanskje 11). Vi har leid to hytter ved Mylla: Hytte 1 er samlingsstedet der vi lager middag, og Hytte 2 er mest til overnatting. Slik får vi både fellesskap og litt pusterom. Med mange personer, to hytter og flere reisefølger trenger vi felles oversikt og tydelig ansvar.
 
 ## Mål
 
@@ -44,7 +44,7 @@ I år samler vi begge familiene til jul. Vi har leid to hytter, så vi får båd
 | [TBD] | Plan delt med familien |
 | [TBD] | Reiseplaner bekreftet |
 | [TBD] | Måltidsplan og innkjøpsansvar fordelt |
-| [TBD] | Avreise / ankomst hyttene |
+| tir. 22.12. (ikke bekreftet) | Avreise / ankomst hyttene |
 | 24.12. | Julaften |
 | [TBD] | Hjemreise |
 
@@ -54,10 +54,10 @@ Full oversikt: [Nedtelling](../tidsplan/nedtelling.md)
 
 | Rolle | Hvem | Ansvar |
 |---|---|---|
-| Prosjektledere | Aleksander og [TBD: navn] | Helhetlig plan, prioriteringer og beslutninger |
+| Prosjektledere | Aleksander og Sunni | Helhetlig plan, prioriteringer og beslutninger |
 | Arbeidsstrømansvarlige | Se [Arbeidsstrømmer](arbeidsstrommer.md) | Leverer sin del og holder status oppdatert |
-| Kontaktperson familie [TBD: familie A] | [TBD] | Videreformidler og samler inn svar |
-| Kontaktperson familie [TBD: familie B] | [TBD] | Videreformidler og samler inn svar |
+| Kontaktperson familie Øyen Aas | [TBD] | Videreformidler og samler inn svar |
+| Kontaktperson familie Stangeland | [TBD] | Videreformidler og samler inn svar |
 
 ## Arbeidsform
 
