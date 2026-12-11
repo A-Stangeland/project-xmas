@@ -11,7 +11,7 @@
 
 | ID | Oppgave | Arbeidsstrøm | Ansvarlig | Frist | Status |
 |---|---|---|---|---|---|
-| T-001 | Fylle inn nøkkelinfo (datoer, sted, antall personer) | Kommunikasjon | Aleksander | 11.12. | ✅ Ferdig |
+| T-001 | Fylle inn nøkkelinfo (datoer, sted, antall personer) | Kommunikasjon | Aleks | 11.12. | ✅ Ferdig |
 | T-002 | Fordele ansvarlige for arbeidsstrømmene | Kommunikasjon | [TBD] | [TBD] | ⬜ Ikke startet |
 | T-003 | Dele nettstedet med familien | Kommunikasjon | [TBD] | [TBD] | ⬜ Ikke startet |
 | T-004 | Samle inn reiseplaner fra alle reisefølger | Reise | [TBD] | [TBD] | ⬜ Ikke startet |

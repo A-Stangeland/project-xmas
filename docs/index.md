@@ -12,10 +12,10 @@
 |---|---|
 | **Hvor** | Mylla (eksakt adresse deles i familiechatten) |
 | **Når** | tir. 22.12. – [TBD: avreisedato] (datoer ikke bekreftet, se R-007) |
-| **Hytte 1** | Øyen Aas + Aleksander og Sunni · 4 soverom · middag og samlingssted |
+| **Hytte 1** | Øyen Aas + Aleks og Sunni · 4 soverom · middag og samlingssted |
 | **Hytte 2** | Stangeland · 3 soverom · mest til overnatting |
 | **Antall** | 10 personer (11 hvis én til fra Øyen Aas blir med, se R-008) |
-| **Prosjektledere** | Aleksander og Sunni |
+| **Prosjektledere** | Aleks og Sunni |
 
 Mer om hyttene: [Hytte 1](hytter.md#hytte-1) · [Hytte 2](hytter.md#hytte-2)
 

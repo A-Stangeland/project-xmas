@@ -3,7 +3,7 @@
 !!! abstract "Kort fortalt"
     - **Mål:** En rolig, hyggelig og godt koordinert jul for familiene Øyen Aas og Stangeland, i to hytter ved Mylla.
     - **Omfang:** Reise, hytter, mat, innkjøp, pakking og program. Budsjett er ikke med.
-    - **Prosjektledere:** Aleksander og Sunni.
+    - **Prosjektledere:** Aleks og Sunni.
     - **Viktigste frist:** Alt praktisk avklart innen [TBD: dato].
 
 ## Bakgrunn
@@ -54,7 +54,7 @@ Full oversikt: [Nedtelling](../tidsplan/nedtelling.md)
 
 | Rolle | Hvem | Ansvar |
 |---|---|---|
-| Prosjektledere | Aleksander og Sunni | Helhetlig plan, prioriteringer og beslutninger |
+| Prosjektledere | Aleks og Sunni | Helhetlig plan, prioriteringer og beslutninger |
 | Arbeidsstrømansvarlige | Se [Arbeidsstrømmer](arbeidsstrommer.md) | Leverer sin del og holder status oppdatert |
 | Kontaktperson familie Øyen Aas | [TBD] | Videreformidler og samler inn svar |
 | Kontaktperson familie Stangeland | [TBD] | Videreformidler og samler inn svar |

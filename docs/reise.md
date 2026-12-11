@@ -14,7 +14,7 @@
 | Reisefølge | Personer | Fra | Avreise | Ankomst | Transport | Skal til | Kontaktperson | Status |
 |---|---|---|---|---|---|---|---|---|
 | Øyen Aas | 3 (kanskje 4) | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 1 | [TBD] | ⬜ Ikke startet |
-| Aleksander og Sunni | 2 | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 1 | [TBD] | ⬜ Ikke startet |
+| Aleks og Sunni | 2 | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 1 | [TBD] | ⬜ Ikke startet |
 | Stangeland | 5 | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 2 | [TBD] | ⬜ Ikke startet |
 
 ## Samkjøring og henting
@@ -28,5 +28,5 @@
 | Reisefølge | Avreise | Transport | Status |
 |---|---|---|---|
 | Øyen Aas | [TBD] | [TBD] | ⬜ Ikke startet |
-| Aleksander og Sunni | [TBD] | [TBD] | ⬜ Ikke startet |
+| Aleks og Sunni | [TBD] | [TBD] | ⬜ Ikke startet |
 | Stangeland | [TBD] | [TBD] | ⬜ Ikke startet |

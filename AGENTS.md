@@ -8,7 +8,7 @@ This repo is the shared planning workspace for **Christmas 2026**. Two families 
 
 | Audience | Role | How they use it |
 |---|---|---|
-| Aleksander and his wife | Planners and owners | Edit Markdown in this repo with git and Claude Code |
+| Aleks and his wife | Planners and owners | Edit Markdown in this repo with git and Claude Code |
 | Extended family | Readers | Read the published website (MkDocs Material on GitHub Pages) |
 
 Everything under `docs/` is published to a **public** website.
