@@ -27,7 +27,7 @@ Mer om hyttene: [Hytte 1](hytter.md#hytte-1) · [Hytte 2](hytter.md#hytte-2)
 | Hytter og soveplasser | [TBD] | 🟡 Pågår | Familiene er fordelt (B-004), romfordeling gjenstår |
 | Mat og måltider | [TBD] | ⬜ Ikke startet | |
 | Innkjøp | [TBD] | ⬜ Ikke startet | |
-| Pakking | [TBD] | ⬜ Ikke startet | |
+| Pakkeliste | [TBD] | ⬜ Ikke startet | |
 | Program og aktiviteter | [TBD] | ⬜ Ikke startet | |
 | Kommunikasjon | [TBD] | 🟡 Pågår | Nøkkelinfo fylt inn (T-001) |
 

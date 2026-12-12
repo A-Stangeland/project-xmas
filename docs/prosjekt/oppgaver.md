@@ -19,7 +19,7 @@
 | T-006 | Samle inn allergier og kostholdsbehov | Mat og måltider | [TBD] | [TBD] | ⬜ Ikke startet |
 | T-007 | Lage måltidsplan og fordele ansvar | Mat og måltider | [TBD] | [TBD] | ⬜ Ikke startet |
 | T-008 | Lage handleliste ut fra måltidsplanen | Innkjøp | [TBD] | [TBD] | ⬜ Ikke startet |
-| T-009 | Lage felles pakkeliste | Pakking | [TBD] | [TBD] | ⬜ Ikke startet |
+| T-009 | Lage felles pakkeliste | Pakkeliste | [TBD] | [TBD] | ⬜ Ikke startet |
 | T-010 | Lage program for dagene på hytta | Program og aktiviteter | [TBD] | [TBD] | ⬜ Ikke startet |
 | T-011 | Bekrefte ankomst- og hjemreisedato (R-007) | Reise | [TBD] | [TBD] | ⬜ Ikke startet |
 | T-012 | Avklare om én til fra Øyen Aas blir med (R-008) | Kommunikasjon | [TBD] | [TBD] | ⬜ Ikke startet |
