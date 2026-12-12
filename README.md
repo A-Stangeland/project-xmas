@@ -1,6 +1,6 @@
 # 🎄 Juleplan 2026
 
-Felles planlegging av jula 2026 for begge familiene, i to leide hytter. Her samler vi alt av reise, hytter, måltider, handlelister, pakkelister, program og oppgaver.
+Felles planlegging av jula 2026 for familiene Aas og Stangeland. Her samler vi alt av reise, hytter, måltider, handlelister, pakkelister, program og oppgaver.
 
 **Nettstedet for familien:** https://a-stangeland.github.io/project-xmas/
 
