@@ -21,7 +21,7 @@
 | T-008 | Lage handleliste ut fra måltidsplanen | Innkjøp | [TBD] | [TBD] | 🟡 Pågår |
 | T-009 | Lage felles pakkeliste | Pakkeliste | [TBD] | [TBD] | 🟡 Pågår |
 | T-010 | Lage program for dagene på hytta | Program og aktiviteter | [TBD] | [TBD] | 🟡 Pågår |
-| T-011 | Bekrefte hjemreisedato (R-007). Ankomst 22.12. er satt (B-007). | Reise | [TBD] | [TBD] | 🟡 Pågår |
+| T-011 | Bekrefte ankomst- og hjemreisedato (R-007) | Reise | Sunni | 13.12. | ✅ Ferdig |
 | T-012 | Avklare om én til fra Øyen Aas blir med (R-008) | Kommunikasjon | [TBD] | [TBD] | ⬜ Ikke startet |
 | T-013 | Sjekke kaffemaskin på Hytte 1 med Thor Gjermund (R-009) | Hytter og soveplasser | Nils | [TBD] | 🟡 Pågår |
 | T-014 | Avklare hvem som tar med champagne til julaften (R-010) | Mat og måltider | [TBD] | [TBD] | ⬜ Ikke startet |

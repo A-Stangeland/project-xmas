@@ -19,9 +19,10 @@
 | B-008 | 13.12.2026 | Ta med eget sengetøy og egne håndklær. Det er også noe på hytta. Det er badstue, stort kjøleskap og fryser (Hytte 1). | Avklart med Nils | Sunni |
 | B-009 | 13.12.2026 | Takkegave til Hytte 2: vakuumpakket fenalår og en flaske akevitt, kjøpt av Stangeland. | Takk for lånet av Torgeir og Lillas hytte | Sunni |
 | B-010 | 13.12.2026 | Kristin og Nils tar med juletre. | Treet til lille julaften | Sunni |
+| B-011 | 13.12.2026 | Hjemreise er 2. juledag, lør. 26.12. Lukker R-007. | Oppholdet er tir. 22.12. – lør. 26.12. | Sunni |
 
 ## Slik logger du en beslutning
 
-1. Gi den neste ledige ID (`B-011` …).
+1. Gi den neste ledige ID (`B-012` …).
 2. Skriv kort **hva** som er bestemt og **hvorfor**.
 3. Hvis beslutningen svarer på et åpent spørsmål, lukk det i [Risiko og åpne spørsmål](risiko.md) og vis til B-ID-en.

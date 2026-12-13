@@ -2,7 +2,7 @@
 
 !!! abstract "Kort fortalt"
     - I år feirer familiene **Øyen Aas** og **Stangeland** jul sammen, i **to hytter ved Mylla i Jevnaker**.
-    - Vi **drar tir. 22.12.** (B-007). Hjemreisedato er ikke bestemt ennå.
+    - Vi **drar tir. 22.12.** og **hjem lør. 26.12.** (2. juledag).
     - **Hytte 1** (Thor Gjermunds) er samlingsstedet. **Hytte 2** (Torgeir og Lillas) er mest til å sove. Det er ca. 2 minutter gange mellom dem.
     - Her finner du alt du trenger: når du skal reise, hvor du skal sove, hva vi spiser, og hva du må ha med. Spørsmål? Ta det i familiechatten.
 
@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | **Hvor** | Mylla i Jevnaker (eksakt adresse deles i familiechatten) |
-| **Når** | tir. 22.12. – [TBD: hjemreise] (hjemreise ikke bekreftet, se R-007) |
+| **Når** | tir. 22.12. – lør. 26.12. (2. juledag) |
 | **Hytte 1** | Thor Gjermunds · Øyen Aas + Aleks og Sunni · 4 soverom · middag og samlingssted |
 | **Hytte 2** | Torgeir og Lillas · Stangeland · 3 soverom · mest til overnatting |
 | **Antall** | 10 personer (11 hvis én til fra Øyen Aas blir med, se R-008) |
@@ -23,7 +23,7 @@ Mer om hyttene: [Hytte 1](hytter.md#hytte-1) · [Hytte 2](hytter.md#hytte-2)
 
 | Arbeidsstrøm | Ansvarlig | Status | Kommentar |
 |---|---|---|---|
-| Reise | [TBD] | 🟡 Pågår | Avreise 22.12. er satt (B-007). Hjemreise og reiseplaner gjenstår |
+| Reise | [TBD] | 🟡 Pågår | Datoer satt (B-007, B-011). Reiseplaner gjenstår |
 | Hytter og soveplasser | [TBD] | 🟡 Pågår | Sengetøy, badstue og fryser avklart (B-008). Romfordeling gjenstår |
 | Mat og måltider | [TBD] | 🟡 Pågår | Dager fylt inn. Dessert og champagne gjenstår |
 | Innkjøp | [TBD] | 🟡 Pågår | Fordelt. Aleks har kjøpt vinen |

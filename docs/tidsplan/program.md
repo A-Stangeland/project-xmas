@@ -1,8 +1,8 @@
 # Program
 
 !!! abstract "Kort fortalt"
-    - Vi samles i **Hytte 1**. Der spiser vi middag hver dag.
-    - Vi **drar tir. 22.12.** (B-007). Hjemreisedato er ikke satt ennå (R-007).
+    - Vi samles i **Hytte 1**. Der spiser vi middag, unntatt på hjemreisedagen.
+    - Vi **drar tir. 22.12.** og **hjem lør. 26.12.** (2. juledag).
     - **Lille julaften:** aperitif og risengrynsgrøt. **Julaften:** julemiddag. **1. juledag:** brunsj og tomatsuppe.
     - Tidspunktene er omtrentlige. Det er jul, ikke jobb.
 
@@ -47,12 +47,6 @@
     | Tid | Hva | Hvor | Hvem |
     |---|---|---|---|
     | [TBD] | Digg frokost | Hytte 1 | Stangeland har handlet inn |
-    | [TBD] | [TBD] | [TBD] | [TBD] |
-
-=== "[TBD: hjemreisedag]"
-
-    | Tid | Hva | Hvor | Hvem |
-    |---|---|---|---|
     | [TBD] | Rydding og vask | Begge hytter | Alle |
     | [TBD] | Utsjekk og hjemreise | | Alle |
 

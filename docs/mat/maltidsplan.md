@@ -27,8 +27,6 @@
 | 1. juledag 25.12. | Snack | Kanelknuter | Hytte 1 | Aleks baker og tar med | ⬜ Ikke startet |
 | 1. juledag 25.12. | Kvelds | Tomatsuppe og ostesmørbrød | Hytte 1 | Aleks lager suppen på forhånd (frossen) | ⬜ Ikke startet |
 | 2. juledag 26.12. | Frokost | Digg frokost | Hytte 1 | Stangeland handler inn | ⬜ Ikke startet |
-| 2. juledag 26.12. | Middag | [TBD] | Hytte 1 | [TBD] | ⬜ Ikke startet |
-| [TBD: hjemreisedag] | Frokost | Rester | [TBD] (R-005) | [TBD] | ⬜ Ikke startet |
 
 Detaljer for innkjøp står i [Handlelisten](handleliste.md).
 

@@ -21,7 +21,7 @@
 | R-004 | Hvilken familie bor i hvilken hytte? | Prosjektlederne | 11.12. | ✅ Ferdig, se B-004 |
 | R-005 | Hvilke måltider spiser vi felles, og hvilke på hver hytte? Middag er felles i Hytte 1 (B-005). Lille julaften, julaften og 1. juledag er fylt inn. Frokost 24.12. og lunsj er ikke avklart. | Prosjektlederne | [TBD] | 🟡 Pågår |
 | R-006 | Hvilke juletradisjoner er viktige for hver familie? | Begge familier | [TBD] | ⬜ Ikke startet |
-| R-007 | Hjemreisedato er ikke bekreftet. Ankomst tir. 22.12. er satt (B-007). | Prosjektlederne | [TBD] | 🟡 Pågår |
+| R-007 | Ankomst- og hjemreisedato? Ankomst tir. 22.12. (B-007). Hjemreise lør. 26.12. (B-011). | Prosjektlederne | 13.12. | ✅ Ferdig, se B-007 og B-011 |
 | R-008 | Blir én person til fra Øyen Aas med? Påvirker soveplasser og matmengder. | Øyen Aas | [TBD] | ⬜ Ikke startet |
 | R-009 | Hva slags kaffemaskin er det på Hytte 1? Trolig presskanne. | Nils sjekker med Thor Gjermund | [TBD] | 🟡 Pågår |
 | R-010 | Hvem tar med champagne og amuse-bouche til julaften? | [TBD] | [TBD] | ⬜ Ikke startet |

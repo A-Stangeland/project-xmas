@@ -2,7 +2,7 @@
 
 !!! abstract "Kort fortalt"
     - Hvert **reisefølge** har én kontaktperson som bekrefter reiseplanen.
-    - Vi **drar tir. 22.12.** (B-007). Hjemreisedato er ikke satt ennå (R-007).
+    - Vi **drar tir. 22.12.** og **hjem lør. 26.12.** (2. juledag, B-007 og B-011).
     - Fyll inn når du drar, hvordan du reiser og når du er fremme, innen **[TBD: frist]**.
     - Trenger du skyss fra stasjon eller flyplass? Si fra, så ordner vi det.
 
@@ -27,6 +27,6 @@
 
 | Reisefølge | Avreise | Transport | Status |
 |---|---|---|---|
-| Øyen Aas | [TBD] | [TBD] | ⬜ Ikke startet |
-| Aleks og Sunni | [TBD] | [TBD] | ⬜ Ikke startet |
-| Stangeland | [TBD] | [TBD] | ⬜ Ikke startet |
+| Øyen Aas | 26.12. | [TBD] | 🟡 Pågår |
+| Aleks og Sunni | 26.12. | [TBD] | 🟡 Pågår |
+| Stangeland | 26.12. | [TBD] | 🟡 Pågår |
