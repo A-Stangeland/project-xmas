@@ -2,7 +2,7 @@
 
 !!! abstract "Kort fortalt"
     - Hvert **reisefølge** har én kontaktperson som bekrefter reiseplanen.
-    - Planlagt ankomst ved Mylla i Jevnaker er **tir. 22.12.**, men datoen er ikke bekreftet (R-007). Hjemreisedato kommer.
+    - Vi **drar tir. 22.12.** (B-007). Hjemreisedato er ikke satt ennå (R-007).
     - Fyll inn når du drar, hvordan du reiser og når du er fremme, innen **[TBD: frist]**.
     - Trenger du skyss fra stasjon eller flyplass? Si fra, så ordner vi det.
 
@@ -13,9 +13,9 @@
 
 | Reisefølge | Personer | Fra | Avreise | Ankomst | Transport | Skal til | Kontaktperson | Status |
 |---|---|---|---|---|---|---|---|---|
-| Øyen Aas | 3 (kanskje 4) | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 1 | [TBD] | ⬜ Ikke startet |
-| Aleks og Sunni | 2 | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 1 | [TBD] | ⬜ Ikke startet |
-| Stangeland | 5 | [TBD] | 22.12. (ikke bekreftet) | [TBD] | [TBD] | Hytte 2 | [TBD] | ⬜ Ikke startet |
+| Øyen Aas | 3 (kanskje 4) | [TBD] | 22.12. | [TBD] | [TBD] | Hytte 1 | [TBD] | 🟡 Pågår |
+| Aleks og Sunni | 2 | [TBD] | 22.12. | [TBD] | [TBD] | Hytte 1 | [TBD] | 🟡 Pågår |
+| Stangeland | 5 | [TBD] | 22.12. | [TBD] | [TBD] | Hytte 2 | [TBD] | 🟡 Pågår |
 
 ## Samkjøring og henting
 

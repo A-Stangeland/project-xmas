@@ -11,11 +11,11 @@
 |---|---|---|---|---|
 | [TBD: dato] | Nøkkelinfo fylt inn (✅ 11.12.) og arbeidsstrømmer fordelt | Prosjektlederne | T-001, T-002 | 🟡 Pågår |
 | [TBD: dato] | Plan delt med familien | [TBD] | T-003 | ⬜ Ikke startet |
-| [TBD: dato] | Datoer, reiseplaner og romfordeling bekreftet | [TBD] | T-004, T-005, T-011, T-012 | ⬜ Ikke startet |
-| [TBD: dato] | Måltidsplan og allergier klare | [TBD] | T-006, T-007 | ⬜ Ikke startet |
-| [TBD: dato] | Handleliste fordelt | [TBD] | T-008 | ⬜ Ikke startet |
-| [TBD: dato] | Pakkeliste og program delt | [TBD] | T-009, T-010 | ⬜ Ikke startet |
-| tir. 22.12. (ikke bekreftet) | Avreise til Mylla | Alle | T-011 | ⬜ Ikke startet |
+| [TBD: dato] | Datoer, reiseplaner og romfordeling bekreftet | [TBD] | T-004, T-005, T-011, T-012 | 🟡 Pågår |
+| [TBD: dato] | Måltidsplan og allergier klare | [TBD] | T-006, T-007, T-014, T-015 | 🟡 Pågår |
+| [TBD: dato] | Handleliste fordelt | [TBD] | T-008, T-017 | 🟡 Pågår |
+| [TBD: dato] | Pakkeliste og program delt | [TBD] | T-009, T-010, T-016 | 🟡 Pågår |
+| tir. 22.12. | Avreise til Mylla | Alle | T-011 | 🟡 Pågår |
 
 ## Uke for uke
 
@@ -28,7 +28,7 @@
 === "Uke 51 (14.–20. des)"
 
     - [ ] Bekrefte reiseplaner (T-004)
-    - [ ] Bekrefte datoer og antall personer (T-011, T-012)
+    - [ ] Bekrefte hjemreise og antall personer (T-011, T-012)
     - [ ] Fordele rom på hyttene (T-005)
     - [ ] Avklare allergier og lage måltidsplan (T-006, T-007)
     - [ ] Lage og fordele handleliste (T-008)
@@ -38,4 +38,4 @@
     - [ ] Handle det som skal kjøpes hjemmefra
     - [ ] Pakke etter [Pakkelisten](../pakkeliste.md)
     - [ ] Sjekke føremelding før avreise
-    - [ ] Reise til Mylla tir. 22.12. (ikke bekreftet) 🎄
+    - [ ] Reise til Mylla tir. 22.12. 🎄

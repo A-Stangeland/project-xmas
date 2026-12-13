@@ -44,7 +44,7 @@ I år samler vi familiene Øyen Aas og Stangeland til jul, til sammen 10 persone
 | [TBD] | Plan delt med familien |
 | [TBD] | Reiseplaner bekreftet |
 | [TBD] | Måltidsplan og innkjøpsansvar fordelt |
-| tir. 22.12. (ikke bekreftet) | Avreise / ankomst hyttene |
+| tir. 22.12. | Avreise / ankomst hyttene |
 | 24.12. | Julaften |
 | [TBD] | Hjemreise |
 

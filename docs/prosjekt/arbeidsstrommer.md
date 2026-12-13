@@ -9,12 +9,12 @@
 
 | Arbeidsstrøm | Ansvarlig | Leveranse | Side | Status |
 |---|---|---|---|---|
-| **Reise** | [TBD] | Bekreftet reiseplan for alle reisefølger | [Reise](../reise.md) | ⬜ Ikke startet |
+| **Reise** | [TBD] | Bekreftet reiseplan for alle reisefølger | [Reise](../reise.md) | 🟡 Pågår |
 | **Hytter og soveplasser** | [TBD] | Fordeling av familier, rom og senger | [Hytter](../hytter.md) | 🟡 Pågår |
-| **Mat og måltider** | [TBD] | Måltidsplan med ansvarlig per måltid | [Måltidsplan](../mat/maltidsplan.md) | ⬜ Ikke startet |
-| **Innkjøp** | [TBD] | Fordelt handleliste, handlet før og etter ankomst | [Handleliste](../mat/handleliste.md) | ⬜ Ikke startet |
-| **Pakkeliste** | [TBD] | Pakkeliste for personer og for hver hytte | [Pakkeliste](../pakkeliste.md) | ⬜ Ikke startet |
-| **Program og aktiviteter** | [TBD] | Dag-for-dag-program | [Program](../tidsplan/program.md) | ⬜ Ikke startet |
+| **Mat og måltider** | [TBD] | Måltidsplan med ansvarlig per måltid | [Måltidsplan](../mat/maltidsplan.md) | 🟡 Pågår |
+| **Innkjøp** | [TBD] | Fordelt handleliste, handlet før og etter ankomst | [Handleliste](../mat/handleliste.md) | 🟡 Pågår |
+| **Pakkeliste** | [TBD] | Pakkeliste for personer og for hver hytte | [Pakkeliste](../pakkeliste.md) | 🟡 Pågår |
+| **Program og aktiviteter** | [TBD] | Dag-for-dag-program | [Program](../tidsplan/program.md) | 🟡 Pågår |
 | **Kommunikasjon** | [TBD] | Familien er informert og svar er samlet inn | [Hjem](../index.md) | 🟡 Pågår |
 
 ## Ansvar per arbeidsstrøm

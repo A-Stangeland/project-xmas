@@ -3,7 +3,7 @@
 !!! abstract "Kort fortalt"
     - Vi får låne **to hytter ved Mylla i Jevnaker**, med **ca. 2 minutter gange** mellom dem.
     - **Hytte 1** er Thor Gjermunds. Der sover Øyen Aas + Aleks og Sunni, og der er vi mest sammen. **Hytte 2** er Torgeir og Lillas og brukes av Stangeland (B-004, B-006).
-    - Romfordelingen er ikke klar ennå (T-005).
+    - Ta med **eget sengetøy og egne håndklær**. Det er også noe på hytta hvis det mangler (B-008).
     - Adresse, nøkkelkode og wifi deles **kun i familiechatten**.
 
 ## Oversikt
@@ -19,7 +19,10 @@
 | **Avstand mellom hyttene** | Ca. 2 minutter gange | |
 | **Innsjekk** | [TBD: tid] | [TBD: tid] |
 | **Utsjekk** | [TBD: tid] | [TBD: tid] |
-| **Sengetøy og håndklær** | [TBD: medbringes / inkludert] | [TBD] |
+| **Sengetøy og håndklær** | Ta med eget. Det er også noe på hytta. | Ta med eget. Det er også noe på hytta. |
+| **Badstue** | Ja | [TBD] |
+| **Kjøleskap og fryser** | Stort kjøleskap og fryser | [TBD] |
+| **Kaffemaskin** | [TBD: trolig presskanne. Nils sjekker med Thor Gjermund.] | [TBD] |
 | **Vask ved utreise** | [TBD: selv / inkludert] | [TBD] |
 | **Kontaktperson** | [TBD] | [TBD] |
 
@@ -34,7 +37,7 @@ Thor Gjermunds hytte · Øyen Aas + Aleks og Sunni · 4 soverom · samlingssted
 | Soverom 3 | [TBD] | [TBD] |
 | Soverom 4 | [TBD] | [TBD] |
 
-**Fasiliteter:** [TBD: f.eks. badstue, peis, oppvaskmaskin, barnestol]
+**Fasiliteter:** Badstue. Stort kjøleskap og fryser. Kaffe: [TBD, trolig presskanne].
 
 ## Hytte 2
 
@@ -52,5 +55,5 @@ Torgeir og Lillas hytte · Stangeland · 3 soverom · mest til overnatting
 
 Middag og det meste av samværet skjer i **Hytte 1** (B-005). Hyttene ligger ca. 2 minutter gange fra hverandre.
 
-!!! tip "Takkegave"
-    Forslag: Stangeland-familien kjøper et **fenalår** som takk for at vi får låne hytta. Se [Pakkelisten](pakkeliste.md) og [Handlelisten](mat/handleliste.md).
+!!! tip "Takkegave til Hytte 2"
+    Stangeland kjøper **vakuumpakket fenalår** og en **flaske akevitt** som takk for lånet av Hytte 2. Se [Pakkelisten](pakkeliste.md) og [Handlelisten](mat/handleliste.md).

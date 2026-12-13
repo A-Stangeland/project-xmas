@@ -1,13 +1,10 @@
 # Program
 
 !!! abstract "Kort fortalt"
-    - Her ser du **hva som skjer hver dag** mens vi er på hyttene.
-    - Vi samles i **Hytte 1**, og der spiser vi middag hver dag. Ellers gjør hver hytte sitt eget.
-    - Ankomst er planlagt **tir. 22.12.** (ikke bekreftet).
+    - Vi samles i **Hytte 1**. Der spiser vi middag hver dag.
+    - Vi **drar tir. 22.12.** (B-007). Hjemreisedato er ikke satt ennå (R-007).
+    - **Lille julaften:** aperitif og risengrynsgrøt. **Julaften:** julemiddag. **1. juledag:** brunsj og tomatsuppe.
     - Tidspunktene er omtrentlige. Det er jul, ikke jobb.
-
-!!! info "Om programmet"
-    Programmet er ikke fylt inn ennå. Rad-eksemplene viser formatet. [TBD]
 
 ## Dag for dag
 
@@ -22,32 +19,37 @@
 
     | Tid | Hva | Hvor | Hvem |
     |---|---|---|---|
-    | [TBD] | Pynte juletreet | [TBD] | [TBD] |
-    | [TBD] | [TBD] | [TBD] | [TBD] |
+    | [TBD] | Pynte juletreet | Hytte 1 | Kristin og Nils tar med treet |
+    | [TBD] | Aperitif: spekemat, ostefat og vin chaud | Hytte 1 | Alle |
+    | [TBD] | Risengrynsgrøt | Hytte 1 | Alle |
+    | [TBD] | Rakfisk | Hytte 1 | Nils tar med |
 
 === "Julaften 24.12."
 
     | Tid | Hva | Hvor | Hvem |
     |---|---|---|---|
-    | [TBD] | Frokost / risengrynsgrøt | [TBD] | [TBD] |
+    | [TBD] | Frokost | [TBD] | [TBD] |
     | [TBD] | Kirke (valgfritt) | [TBD] | [TBD] |
+    | [TBD] | Champagne og amuse-bouche | Hytte 1 | [TBD] hvem som tar med (R-010) |
     | [TBD] | Julemiddag | Hytte 1 | Alle |
-    | [TBD] | Gaver | [TBD] | Alle |
+    | [TBD] | Gaver | Hytte 1 | Alle |
 
 === "1. juledag 25.12."
 
     | Tid | Hva | Hvor | Hvem |
     |---|---|---|---|
-    | [TBD] | Rolig morgen | Hver hytte | Alle |
-    | [TBD] | [TBD] | [TBD] | [TBD] |
+    | [TBD] | Stor julebrunsj (rester fra julaften) | Hytte 1 | Alle |
+    | [TBD] | Kanelknuter | Hytte 1 | Aleks |
+    | [TBD] | Tomatsuppe og ostesmørbrød | Hytte 1 | Aleks har suppen med frossen |
 
 === "2. juledag 26.12."
 
     | Tid | Hva | Hvor | Hvem |
     |---|---|---|---|
+    | [TBD] | Digg frokost | Hytte 1 | Stangeland har handlet inn |
     | [TBD] | [TBD] | [TBD] | [TBD] |
 
-=== "[TBD: avreisedag]"
+=== "[TBD: hjemreisedag]"
 
     | Tid | Hva | Hvor | Hvem |
     |---|---|---|---|
@@ -58,4 +60,5 @@
 
 | Tradisjon | Familie | Når | Ansvarlig |
 |---|---|---|---|
+| Juletre | | Lille julaften | Kristin og Nils tar med treet |
 | [TBD] | [TBD] | [TBD] | [TBD] |
