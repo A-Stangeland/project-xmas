@@ -1,14 +1,14 @@
 # Mandat
 
 !!! abstract "Kort fortalt"
-    - **Mål:** En rolig, hyggelig og godt koordinert jul for familiene Øyen Aas og Stangeland, i to hytter ved Mylla.
+    - **Mål:** En rolig, hyggelig og godt koordinert jul for familiene Øyen Aas og Stangeland, i to hytter ved Mylla i Jevnaker.
     - **Omfang:** Reise, hytter, mat, innkjøp, pakking og program. Budsjett er ikke med.
     - **Prosjektledere:** Aleks og Sunni.
     - **Viktigste frist:** Alt praktisk avklart innen [TBD: dato].
 
 ## Bakgrunn
 
-I år samler vi familiene Øyen Aas og Stangeland til jul, til sammen 10 personer (kanskje 11). Vi har leid to hytter ved Mylla: Hytte 1 er samlingsstedet der vi lager middag, og Hytte 2 er mest til overnatting. Slik får vi både fellesskap og litt pusterom. Med mange personer, to hytter og flere reisefølger trenger vi felles oversikt og tydelig ansvar.
+I år samler vi familiene Øyen Aas og Stangeland til jul, til sammen 10 personer (kanskje 11). Vi får låne to hytter ved Mylla i Jevnaker: Hytte 1 (Thor Gjermunds) er samlingsstedet der vi lager middag, og Hytte 2 (Torgeir og Lillas) er mest til overnatting. Slik får vi både fellesskap og litt pusterom. Med mange personer, to hytter og flere reisefølger trenger vi felles oversikt og tydelig ansvar.
 
 ## Mål
 
@@ -32,7 +32,7 @@ I år samler vi familiene Øyen Aas og Stangeland til jul, til sammen 10 persone
 |---|---|
 | Reise til og fra hyttene | Budsjett og kostnadsfordeling |
 | Fordeling av hytter og soveplasser | Gaveønsker og gavekoordinering [TBD: bekreft] |
-| Måltidsplan og handleliste | Booking av hyttene (allerede gjort) |
+| Måltidsplan og handleliste | Å skaffe hyttene (allerede avklart) |
 | Pakkelister | |
 | Program og aktiviteter | |
 | Kommunikasjon med familien | |

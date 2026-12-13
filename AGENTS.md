@@ -4,7 +4,7 @@ This file is for AI agents (Claude Code and others) **and** for the two human pl
 
 ## 1. Purpose and audience
 
-This repo is the shared planning workspace for **Christmas 2026**. Two families are joining up and staying in **two rented cabins** (Hytte 1 and Hytte 2). The project is about **coordination**: travel, cabins, meals, shopping, packing, the programme, and who does what. **Budget and cost tracking are out of scope.**
+This repo is the shared planning workspace for **Christmas 2026**. Two families are joining up and staying in **two borrowed cabins** (Hytte 1 and Hytte 2). The project is about **coordination**: travel, cabins, meals, shopping, packing, the programme, and who does what. **Budget and cost tracking are out of scope.**
 
 | Audience | Role | How they use it |
 |---|---|---|

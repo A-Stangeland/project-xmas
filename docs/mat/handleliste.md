@@ -14,6 +14,7 @@
 | Drikke | [TBD] | [TBD] | [TBD] | ⬜ Ikke startet |
 | Bakst og julegodt | [TBD] | [TBD] | [TBD] | ⬜ Ikke startet |
 | Husholdning | [TBD] | Nær hytta | Begge | ⬜ Ikke startet |
+| Takkegave (fenalår) | Stangeland-familien | Hjemmefra | [TBD] | ⬜ Ikke startet |
 
 ## Lister
 
@@ -42,3 +43,7 @@
     - [ ] Toalettpapir
     - [ ] Fyrstikker og tennbriketter
     - [ ] Telys og stearinlys
+
+=== "Takkegave"
+
+    - [ ] Fenalår (Stangeland-familien)

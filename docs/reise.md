@@ -2,7 +2,7 @@
 
 !!! abstract "Kort fortalt"
     - Hvert **reisefølge** har én kontaktperson som bekrefter reiseplanen.
-    - Planlagt ankomst ved Mylla er **tir. 22.12.**, men datoen er ikke bekreftet (R-007). Hjemreisedato kommer.
+    - Planlagt ankomst ved Mylla i Jevnaker er **tir. 22.12.**, men datoen er ikke bekreftet (R-007). Hjemreisedato kommer.
     - Fyll inn når du drar, hvordan du reiser og når du er fremme, innen **[TBD: frist]**.
     - Trenger du skyss fra stasjon eller flyplass? Si fra, så ordner vi det.
 

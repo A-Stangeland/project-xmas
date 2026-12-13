@@ -13,6 +13,7 @@
 | Brettspill og kortstokk | [TBD] | [TBD] | ⬜ Ikke startet |
 | Høyttaler for julemusikk | [TBD] | [TBD] | ⬜ Ikke startet |
 | Gaver | Felles hytte | Hver enkelt | ⬜ Ikke startet |
+| Fenalår (takkegave for lånet av hytta) | [TBD] | Stangeland-familien | ⬜ Ikke startet |
 | [TBD] | [TBD] | [TBD] | ⬜ Ikke startet |
 
 ## Sjekklister
