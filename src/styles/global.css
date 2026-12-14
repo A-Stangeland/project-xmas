@@ -234,6 +234,8 @@ main {
   position: relative;
   z-index: 2;
   padding-block: 1.4rem 5.5rem;
+  /* Tett kontur + myk glød, så teksten er lesbar også over snø og trær i scenen. */
+  --hero-shadow: 0 1px 3px rgb(8 20 28 / 60%), 0 0 14px rgb(8 20 28 / 60%), 0 2px 32px rgb(8 20 28 / 55%);
 }
 .hero.compact {
   padding-block: 0.6rem 3.6rem;
@@ -241,7 +243,7 @@ main {
 .hero h1 {
   color: #fff;
   margin: 0;
-  text-shadow: 0 2px 12px rgb(0 0 0 / 30%);
+  text-shadow: var(--hero-shadow);
 }
 .hero .eyebrow {
   color: var(--gold-soft);
@@ -250,11 +252,13 @@ main {
   text-transform: uppercase;
   font-size: 0.8rem;
   margin: 0 0 0.35rem;
+  text-shadow: var(--hero-shadow);
 }
 .hero .lede {
   color: #efe8da;
   margin: 0.5rem 0 0;
   max-width: 38rem;
+  text-shadow: var(--hero-shadow);
 }
 
 @media (max-width: 760px) {
