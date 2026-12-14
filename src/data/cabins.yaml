@@ -6,7 +6,7 @@
   beskrivelse: "Øyen Aas + Aleks og Sunni · 4 soverom · samlingssted, middag og badstue"
   fakta:
     - { label: Hvem bor her, verdi: "Øyen Aas (3, kanskje 4) + Aleks og Sunni" }
-    - { label: Antall personer, verdi: "5 (kanskje 6, se R-008)" }
+    - { label: Antall personer, verdi: "5 (kanskje 6)" }
     - { label: Soverom, verdi: "4" }
     - { label: Sengeplasser, verdi: "[TBD]" }
     - { label: Brukes til, verdi: "Middag, samling, overnatting" }
@@ -22,7 +22,7 @@
     - { navn: Nils, personer: 1, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
     - { navn: Kristin og Johanne, personer: 2, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
     - { navn: Aleks og Sunni, personer: 2, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
-    - { navn: Ekstra rom, personer: 1, seng: "[TBD: dobbeltseng eller to enkeltsenger]", merknad: "Til én til fra Øyen Aas, hvis hen blir med (R-008)" }
+    - { navn: Ekstra rom, personer: 1, seng: "[TBD: dobbeltseng eller to enkeltsenger]", merknad: "Til én til fra Øyen Aas, hvis hen blir med" }
   fasiliteter: "Badstue. Stort kjøleskap og fryser. Kaffe: [TBD, trolig presskanne]."
 - id: hytte-2
   navn: Hytte 2

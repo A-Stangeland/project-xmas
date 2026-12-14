@@ -1,5 +1,5 @@
 # Måltidsplan per dag. «retter» er detaljene for dager med flere retter.
-# Hvert måltid skal ha et vegetar-/pescetar-alternativ og glutenfrie alternativer (B-015).
+# Hvert måltid skal ha et vegetar-/pescetar-alternativ og glutenfrie alternativer.
 - id: "2026-12-22"
   dato: "2026-12-22"
   navn: Ankomst
@@ -14,24 +14,24 @@
   retter:
     - { rett: Spekemat og ost, detaljer: "Ostefat. Sunni tar med ost fra Frankrike.", ansvarlig: Øyen Aas handler inn, status: ikke-startet }
     - { rett: Vin chaud (gløgg), detaljer: "4 flasker vin er handlet. Krydder (hel kanel, muskatnøtt, stjernanis, nellik, appelsin) tar familien til Aleks med.", ansvarlig: "Aleks (vin) · familien til Aleks (krydder)", status: pagar }
-    - { rett: Risengrynsgrøt, detaljer: "Risgryn og melk. Sukker og vanilje mangler ansvarlig (R-013).", ansvarlig: Stangeland handler risgryn og melk, status: ikke-startet }
+    - { rett: Risengrynsgrøt, detaljer: "Risgryn og melk. Sukker og vanilje mangler ansvarlig.", ansvarlig: Stangeland handler risgryn og melk, status: ikke-startet }
     - { rett: Rakfisk, detaljer: "Tas med. Kan også brukes som amuse-bouche på julaften.", ansvarlig: Nils, status: ikke-startet }
 - id: "2026-12-24"
   dato: "2026-12-24"
   navn: Julaften
   maltider:
-    - { maltid: Frokost, hva: "[TBD]", hvor: "[TBD] (R-005)", ansvarlig: "[TBD]", status: ikke-startet }
+    - { maltid: Frokost, hva: "[TBD]", hvor: "[TBD]", ansvarlig: "[TBD]", status: ikke-startet }
     - { maltid: Julemiddag, hva: "Ribbe, medisterkaker, sossiser, grønnkålsalat, rosenkål. Veggis-alternativ.", hvor: Hytte 1, ansvarlig: Se retter, status: pagar }
-    - { maltid: Dessert, hva: "[TBD]", hvor: Hytte 1, ansvarlig: "[TBD] (R-011)", status: ikke-startet }
+    - { maltid: Dessert, hva: "[TBD]", hvor: Hytte 1, ansvarlig: "[TBD]", status: ikke-startet }
   retter:
-    - { rett: Champagne og amuse-bouche, detaljer: "Liten smakebit, f.eks. rakfisk", ansvarlig: "[TBD] hvem som tar med (R-010). Nils tar med rakfisk.", status: ikke-startet }
+    - { rett: Champagne og amuse-bouche, detaljer: "Liten smakebit, f.eks. rakfisk", ansvarlig: "[TBD] hvem som tar med. Nils tar med rakfisk.", status: ikke-startet }
     - { rett: Ribbe, ansvarlig: Øyen Aas handler inn, status: ikke-startet }
     - { rett: Medisterkaker og sossiser, ansvarlig: Øyen Aas handler inn, status: ikke-startet }
     - { rett: Grønnkålsalat, detaljer: "Mandler, grønnkål, sitron, parmesan", ansvarlig: Aleks henter grønnkål i innvandrerbutikk, status: ikke-startet }
     - { rett: Rosenkål, ansvarlig: Øyen Aas handler inn, status: ikke-startet }
     - { rett: Mandelpoteter og annet tilbehør, detaljer: Øyen Aas vet hva som skal handles inn, ansvarlig: Øyen Aas, status: ikke-startet }
-    - { rett: Veggis-alternativ, detaljer: "Torsk eller nøttestek (R-012)", ansvarlig: Nina (Stangeland), status: ikke-startet }
-    - { rett: Dessert, ansvarlig: "[TBD] (R-011)", status: ikke-startet }
+    - { rett: Veggis-alternativ, detaljer: "Torsk eller nøttestek", ansvarlig: Nina (Stangeland), status: ikke-startet }
+    - { rett: Dessert, ansvarlig: "[TBD]", status: ikke-startet }
 - id: "2026-12-25"
   dato: "2026-12-25"
   navn: 1. juledag
@@ -39,7 +39,7 @@
     - { maltid: Julebrunsj, hva: Rester fra julaften, hvor: Hytte 1, ansvarlig: Alle, status: ikke-startet }
     - { maltid: Snack, hva: Kanelknuter, hvor: Hytte 1, ansvarlig: Aleks baker og tar med, status: ikke-startet }
     - { maltid: Kvelds, hva: Tomatsuppe og ostesmørbrød, hvor: Hytte 1, ansvarlig: Aleks lager suppen på forhånd (frossen), status: ikke-startet }
-  notat: "Brunsjen er rester fra julaften. Til ostesmørbrødene bruker vi ekstra brød fra frokostinnkjøpet og ekstra ost fra 23.12. Aleks lager tomatsuppen hjemme, fryser den ned og tar den med. Det er fryser på hytta (B-008)."
+  notat: "Brunsjen er rester fra julaften. Til ostesmørbrødene bruker vi ekstra brød fra frokostinnkjøpet og ekstra ost fra 23.12. Aleks lager tomatsuppen hjemme, fryser den ned og tar den med. Det er fryser på hytta."
 - id: "2026-12-26"
   dato: "2026-12-26"
   navn: 2. juledag

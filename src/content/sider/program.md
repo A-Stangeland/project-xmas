@@ -14,4 +14,4 @@ kortFortalt:
 | Juletre | | Lille julaften | Kristin og Nils tar med treet |
 | [TBD] | [TBD] | [TBD] | [TBD] |
 
-Har familien din en tradisjon vi bør ta med? Si fra i familiechatten (R-006).
+Har familien din en tradisjon vi bør ta med? Si fra i familiechatten.

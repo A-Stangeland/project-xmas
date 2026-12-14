@@ -22,7 +22,7 @@
   hendelser:
     - { tid: "[TBD]", hva: Frokost, hvor: "[TBD]", hvem: "[TBD]" }
     - { tid: "[TBD]", hva: Kirke (valgfritt), hvor: "[TBD]", hvem: "[TBD]" }
-    - { tid: "[TBD]", hva: Champagne og amuse-bouche, hvor: Hytte 1, hvem: "[TBD] hvem som tar med (R-010)" }
+    - { tid: "[TBD]", hva: Champagne og amuse-bouche, hvor: Hytte 1, hvem: "[TBD] hvem som tar med" }
     - { tid: "[TBD]", hva: Julemiddag, hvor: Hytte 1, hvem: Alle }
     - { tid: "[TBD]", hva: Gaver, hvor: Hytte 1, hvem: Alle }
 - id: "2026-12-25"

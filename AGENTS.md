@@ -62,7 +62,7 @@ astro.config.mjs              → site config (base path /project-xmas)
 | Charter, workstreams, tasks (T), decisions (B), risks (R), milestones | `src/content/planlegging/*.md` | Aleks/Sunni via git |
 | **Shared gear, shopping list, participant tasks, tasks during the stay** | **Supabase table `todos`** (B-017) | **Anyone in the family, on the website** |
 
-Do **not** add shared gear, shopping items or participant to-dos to Markdown or YAML; they belong in the shared list. The T-tracker in `planlegging/oppgaver.md` remains the planners' project tracker. When a T-item is something a participant must do, it can *also* be added to the shared list with the T-ID in its title (for example `Ta med juletre (T-016)`).
+Do **not** add shared gear, shopping items or participant to-dos to Markdown or YAML; they belong in the shared list. The T-tracker in `planlegging/oppgaver.md` remains the planners' project tracker. When a T-item is something a participant must do, it can *also* be added to the shared list, in plain words without the T-ID (see §4.2).
 
 ## 4. Content conventions
 
@@ -98,6 +98,8 @@ These follow consulting-style communication: lead with the answer, give every it
 | `R-001` | Risk or open question | `src/content/planlegging/risiko.md` |
 
 Cross-reference by ID, for example "Se B-003". Done tasks stay in the table with status ✅ and are never deleted.
+
+**IDs belong only in the Planlegging tab** (`src/content/planlegging/`). Do not mention T-, B- or R-IDs on participant pages, in `src/data/*.yaml`, in components, or in the shared to-do list. Participants don't need them; state the fact or decision in plain words instead.
 
 ### 4.3 Status legend (use exactly these)
 In Markdown tables: ⬜ Ikke startet · 🟡 Pågår · ✅ Ferdig · 🔴 Blokkert
