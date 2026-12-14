@@ -42,8 +42,8 @@ export default function TodayView({ avreise, hjemreise, planleggingsfrist, days 
           {frist >= 0 && (
             <p class="countdown-deadline">
               {frist === 0
-                ? 'I dag er siste frist for å avklare alt i planen.'
-                : `Alt skal være avklart innen ${shortDate(planleggingsfrist)} (om ${plural(frist, 'dag', 'dager')}).`}
+                ? 'I dag spikrer vi planen. Har du ønsker eller innspill, si fra i dag!'
+                : `Har du ønsker eller innspill? Si fra innen ${shortDate(planleggingsfrist)} (om ${plural(frist, 'dag', 'dager')}), så rekker vi å ordne alt før vi drar.`}
             </p>
           )}
         </div>
