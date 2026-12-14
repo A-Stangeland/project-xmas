@@ -21,6 +21,7 @@
 | Rakfisk | Hytte 1 | Nils | ⬜ Ikke startet |
 | Tomatsuppe (frossen) | Hytte 1 | Aleks | ⬜ Ikke startet |
 | Kanelknuter | Hytte 1 | Aleks | ⬜ Ikke startet |
+| Ved | Hytte 1 | [TBD] | ⬜ Ikke startet |
 | [TBD] | [TBD] | [TBD] | ⬜ Ikke startet |
 
 ## Sjekklister
@@ -40,31 +41,8 @@
     - [ ] Badetøy (det er badstue)
     - [ ] Gaver
 
-=== "Barn"
-
-    - [ ] Ekstra skift
-    - [ ] Kosedyr / sovebamse
-    - [ ] Leker og bøker
-    - [ ] Akebrett
-    - [ ] [TBD]
-
-=== "Felles per hytte"
-
-    - [ ] Reiseapotek (plaster, febernedsettende, termometer)
-    - [ ] Hodelykter / lommelykt
-    - [ ] Skjøteledning
-    - [ ] [TBD]
-
 === "Aktiviteter"
 
-    - [ ] Ski og staver [TBD: er det skiføre?]
-    - [ ] Skiskoer
+    - [ ] Skiutstyr [TBD: er det skiføre?]
     - [ ] Termos og sitteunderlag
     - [ ] [TBD]
-
-=== "Bilen"
-
-    - [ ] Vinterdekk og kjetting
-    - [ ] Spade og isskrape
-    - [ ] Pledd
-    - [ ] Fulladet / full tank
