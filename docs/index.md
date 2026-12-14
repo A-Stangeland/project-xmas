@@ -2,7 +2,7 @@
 
 !!! abstract "Kort fortalt"
     - I år feirer familiene **Øyen Aas** og **Stangeland** jul sammen, i **to hytter ved Mylla i Jevnaker**.
-    - Vi **drar tir. 22.12.** og **hjem lør. 26.12.** (2. juledag).
+    - Vi **drar tir. 22.12.** og **hjem lør. 26.12.** (2. juledag). **Alt skal være avklart innen fre. 18.12.**
     - **Hytte 1** (Thor Gjermunds) er samlingsstedet. **Hytte 2** (Torgeir og Lillas) er mest til å sove. Det er ca. 2 minutter gange mellom dem.
     - Her finner du alt du trenger: når du skal reise, hvor du skal sove, hva vi spiser, og hva du må ha med. Spørsmål? Ta det i familiechatten.
 
@@ -15,21 +15,23 @@
 | **Hytte 1** | Thor Gjermunds · Øyen Aas + Aleks og Sunni · 4 soverom · middag og samlingssted |
 | **Hytte 2** | Torgeir og Lillas · Stangeland · 3 soverom · mest til overnatting |
 | **Antall** | 10 personer (11 hvis én til fra Øyen Aas blir med, se R-008) |
-| **Prosjektledere** | Aleks og Sunni |
+| **Prosjektledere** | Aleks (følger opp Stangeland) og Sunni (følger opp Øyen Aas) |
 
 Mer om hyttene: [Hytte 1](hytter.md#hytte-1) · [Hytte 2](hytter.md#hytte-2)
 
 ## Status
 
-| Arbeidsstrøm | Ansvarlig | Status | Kommentar |
-|---|---|---|---|
-| Reise | [TBD] | 🟡 Pågår | Datoer satt (B-007, B-011). Reiseplaner gjenstår |
-| Hytter og soveplasser | [TBD] | 🟡 Pågår | Sengetøy, badstue og fryser avklart (B-008). Romfordeling gjenstår |
-| Mat og måltider | [TBD] | 🟡 Pågår | Dager fylt inn. Dessert og champagne gjenstår |
-| Innkjøp | [TBD] | 🟡 Pågår | Fordelt. Aleks har kjøpt vinen |
-| Pakkeliste | [TBD] | 🟡 Pågår | Sengetøy, badetøy, juletre og takkegave på plass |
-| Program og aktiviteter | [TBD] | 🟡 Pågår | Dager fylt inn. Tidspunkter gjenstår |
-| Kommunikasjon | [TBD] | 🟡 Pågår | Nøkkelinfo fylt inn (T-001) |
+Aleks og Sunni deler alle arbeidsstrømmene. Aleks følger opp Stangeland, og Sunni følger opp Øyen Aas (B-012).
+
+| Arbeidsstrøm | Status | Kommentar |
+|---|---|---|
+| Reise | 🟡 Pågår | Datoer satt (B-007, B-011). Reiseplaner gjenstår, frist 18.12. |
+| Hytter og soveplasser | 🟡 Pågår | Romfordeling klar (B-014). Dobbeltseng eller to enkeltsenger gjenstår |
+| Mat og måltider | 🟡 Pågår | Dager og kosthold avklart (B-015). Dessert og champagne gjenstår |
+| Innkjøp | 🟡 Pågår | Fordelt. Aleks har kjøpt vinen |
+| Pakkeliste | 🟡 Pågår | Sengetøy, badetøy, juletre og takkegave på plass |
+| Program og aktiviteter | 🟡 Pågår | Dager fylt inn. Tidspunkter gjenstår |
+| Kommunikasjon | 🟡 Pågår | Ansvar fordelt per familie (B-012). Nettstedet skal deles med familien |
 
 Detaljer: [Arbeidsstrømmer](prosjekt/arbeidsstrommer.md) · [Oppgaver](prosjekt/oppgaver.md)
 

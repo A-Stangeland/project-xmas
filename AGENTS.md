@@ -69,8 +69,10 @@ Cross-reference by ID, for example "Se B-003". Done tasks stay in the table with
 ⬜ Ikke startet · 🟡 Pågår · ✅ Ferdig · 🔴 Blokkert
 
 ### 4.4 Project-management rules
-- **Charter → workstreams → tasks.** Every task belongs to one workstream. Every workstream has one owner.
-- **One owner per task** (a single person, not "alle"), and **every task has a deadline**.
+- **Charter → workstreams → tasks.** Every task belongs to one workstream.
+- **Ownership is split by family, not by workstream (B-012).** Aleks and Sunni share all workstreams. Aleks follows up the Stangeland family; Sunni follows up the Øyen Aas family. Workstream tables have no owner column.
+- **Every task has one owner and a deadline.** The owner is a single named person when one person does the work, or "Aleks og Sunni" when both families must be followed up. Never "alle".
+- **Planning deadline is fre. 18.12. (B-013).** Default new planning tasks and open questions to that date; buying and packing tasks run until departure tir. 22.12.
 - **When a decision is made, log it** in `beslutninger.md`: what was decided, why, who decided, and when.
 - **Unknowns and risks** go in `risiko.md` with an owner and a mitigation. When an open question is answered, close the R-item and log a B-item.
 - **Keep everything consistent.** If a change affects dates, tasks or owners, update `oppgaver.md`, `tidsplan/nedtelling.md`, the relevant topic page, and the status on `index.md` in the same commit.

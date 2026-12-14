@@ -20,9 +20,13 @@
 | B-009 | 13.12.2026 | Takkegave til Hytte 2: vakuumpakket fenalår og en flaske akevitt, kjøpt av Stangeland. | Takk for lånet av Torgeir og Lillas hytte | Sunni |
 | B-010 | 13.12.2026 | Kristin og Nils tar med juletre. | Treet til lille julaften | Sunni |
 | B-011 | 13.12.2026 | Hjemreise er 2. juledag, lør. 26.12. Lukker R-007. | Oppholdet er tir. 22.12. – lør. 26.12. | Sunni |
+| B-012 | 14.12.2026 | Aleks og Sunni deler alle arbeidsstrømmene. Ansvaret er delt per familie: **Aleks følger opp Stangeland**, og **Sunni følger opp Øyen Aas**. | Begge jobber med de fleste arbeidsstrømmene, så én ansvarlig per arbeidsstrøm passer dårlig. Det er naturlig at hver følger opp sin egen familie. | Aleks og Sunni |
+| B-013 | 14.12.2026 | Alt i planen skal være avklart innen **fre. 18.12.** | Da rekker vi å handle det som mangler og koordinere resten før avreise tir. 22.12. | Aleks og Sunni |
+| B-014 | 14.12.2026 | Romfordeling. Hytte 1: NE · K og J · Aleks og Sunni, og eventuelt én til fra Øyen Aas (R-008). Hytte 2: NS · O og B · P og Y. Badstua på Hytte 1 brukes av alle. | Alle får en soveplass, og den ekstra personen fra Øyen Aas får plass på Hytte 1 hvis hen blir med. | Aleks og Sunni |
+| B-015 | 14.12.2026 | Hvert måltid skal ha et **vegetar- eller pescetar-alternativ**, og vi tar hensyn til **glutenintoleranse**. Lukker T-006. | Én av oss er pescetarianer, og én har glutenintoleranse. | Aleks og Sunni |
 
 ## Slik logger du en beslutning
 
-1. Gi den neste ledige ID (`B-012` …).
+1. Gi den neste ledige ID (`B-016` …).
 2. Skriv kort **hva** som er bestemt og **hvorfor**.
 3. Hvis beslutningen svarer på et åpent spørsmål, lukk det i [Risiko og åpne spørsmål](risiko.md) og vis til B-ID-en.

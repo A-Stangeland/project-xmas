@@ -3,6 +3,8 @@
 !!! abstract "Kort fortalt"
     - Vi får låne **to hytter ved Mylla i Jevnaker**, med **ca. 2 minutter gange** mellom dem.
     - **Hytte 1** er Thor Gjermunds. Der sover Øyen Aas + Aleks og Sunni, og der er vi mest sammen. **Hytte 2** er Torgeir og Lillas og brukes av Stangeland (B-004, B-006).
+    - **Romfordelingen er klar** (B-014). Vi vet ennå ikke hvilke rom som har dobbeltseng og hvilke som har to enkeltsenger.
+    - Badstua er på Hytte 1, og den bruker alle.
     - Ta med **eget sengetøy og egne håndklær**. Det er også noe på hytta hvis det mangler (B-008).
     - Adresse, nøkkelkode og wifi deles **kun i familiechatten**.
 
@@ -20,8 +22,8 @@
 | **Innsjekk** | [TBD: tid] | [TBD: tid] |
 | **Utsjekk** | [TBD: tid] | [TBD: tid] |
 | **Sengetøy og håndklær** | Ta med eget. Det er også noe på hytta. | Ta med eget. Det er også noe på hytta. |
-| **Badstue** | Ja | [TBD] |
-| **Kjøleskap og fryser** | Stort kjøleskap og fryser | [TBD] |
+| **Badstue** | Ja | Vi bruker badstua på Hytte 1. |
+| **Kjøleskap og fryser** | Stort kjøleskap og fryser | Kjøleskap. Trolig fryser [TBD: bekreft]. |
 | **Kaffemaskin** | [TBD: trolig presskanne. Nils sjekker med Thor Gjermund.] | [TBD] |
 | **Vask ved utreise** | [TBD: selv / inkludert] | [TBD] |
 | **Kontaktperson** | [TBD] | [TBD] |
@@ -30,12 +32,12 @@
 
 Thor Gjermunds hytte · Øyen Aas + Aleks og Sunni · 4 soverom · samlingssted
 
-| Rom | Senger | Hvem sover her |
+| Hvem sover sammen | Personer | Seng |
 |---|---|---|
-| Soverom 1 | [TBD] | [TBD] |
-| Soverom 2 | [TBD] | [TBD] |
-| Soverom 3 | [TBD] | [TBD] |
-| Soverom 4 | [TBD] | [TBD] |
+| NE | 1 | [TBD: dobbeltseng eller to enkeltsenger] |
+| K og J | 2 | [TBD: dobbeltseng eller to enkeltsenger] |
+| Aleks og Sunni | 2 | [TBD: dobbeltseng eller to enkeltsenger] |
+| Én til fra Øyen Aas, hvis hen blir med (R-008) | 1 | [TBD: dobbeltseng eller to enkeltsenger] |
 
 **Fasiliteter:** Badstue. Stort kjøleskap og fryser. Kaffe: [TBD, trolig presskanne].
 
@@ -43,13 +45,13 @@ Thor Gjermunds hytte · Øyen Aas + Aleks og Sunni · 4 soverom · samlingssted
 
 Torgeir og Lillas hytte · Stangeland · 3 soverom · mest til overnatting
 
-| Rom | Senger | Hvem sover her |
+| Hvem sover sammen | Personer | Seng |
 |---|---|---|
-| Soverom 1 | [TBD] | [TBD] |
-| Soverom 2 | [TBD] | [TBD] |
-| Soverom 3 | [TBD] | [TBD] |
+| NS | 1 | [TBD: dobbeltseng eller to enkeltsenger] |
+| O og B | 2 | [TBD: dobbeltseng eller to enkeltsenger] |
+| P og Y | 2 | [TBD: dobbeltseng eller to enkeltsenger] |
 
-**Fasiliteter:** [TBD]
+**Fasiliteter:** Kjøleskap, trolig også fryser [TBD: bekreft]. Badstua og samlingsstedet er på Hytte 1.
 
 ## Felles møteplass
 

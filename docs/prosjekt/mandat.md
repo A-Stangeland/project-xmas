@@ -4,7 +4,7 @@
     - **Mål:** En rolig, hyggelig og godt koordinert jul for familiene Øyen Aas og Stangeland, i to hytter ved Mylla i Jevnaker.
     - **Omfang:** Reise, hytter, mat, innkjøp, pakking og program. Budsjett er ikke med.
     - **Prosjektledere:** Aleks og Sunni.
-    - **Viktigste frist:** Alt praktisk avklart innen [TBD: dato].
+    - **Viktigste frist:** Alt praktisk avklart innen **fre. 18.12.** (B-013), så vi rekker å handle og koordinere før avreise.
 
 ## Bakgrunn
 
@@ -13,14 +13,14 @@ I år samler vi familiene Øyen Aas og Stangeland til jul, til sammen 10 persone
 ## Mål
 
 1. **Alle vet hva de skal gjøre**: hvem som reiser når, hvor de sover, og hva de skal ha med.
-2. **Ingen dobbeltarbeid og ingenting glemt**: alle oppgaver har én ansvarlig og en frist.
+2. **Ingen dobbeltarbeid og ingenting glemt**: alle oppgaver har en ansvarlig og en frist.
 3. **Rolig jul på hytta**: det praktiske er gjort før vi drar, så vi kan senke skuldrene.
 
 ## Suksesskriterier
 
 | # | Kriterium | Måles ved |
 |---|---|---|
-| 1 | Alle reisefølger har bekreftet reiseplan | Alle rader i [Reise](../reise.md) er ✅ innen [TBD: dato] |
+| 1 | Alle reisefølger har bekreftet reiseplan | Alle rader i [Reise](../reise.md) er ✅ innen fre. 18.12. |
 | 2 | Alle har en soveplass | Romfordelingen i [Hytter](../hytter.md) er bekreftet |
 | 3 | Alle måltider har en ansvarlig | Ingen tomme ansvarlig-felt i [Måltidsplan](../mat/maltidsplan.md) |
 | 4 | Innkjøp er fordelt | [Handleliste](../mat/handleliste.md) har en ansvarlig per kategori |
@@ -41,9 +41,9 @@ I år samler vi familiene Øyen Aas og Stangeland til jul, til sammen 10 persone
 
 | Dato | Milepæl |
 |---|---|
-| [TBD] | Plan delt med familien |
-| [TBD] | Reiseplaner bekreftet |
-| [TBD] | Måltidsplan og innkjøpsansvar fordelt |
+| fre. 18.12. | Plan delt med familien |
+| fre. 18.12. | Reiseplaner bekreftet |
+| fre. 18.12. | Måltidsplan og innkjøpsansvar fordelt |
 | tir. 22.12. | Avreise / ankomst hyttene |
 | 24.12. | Julaften |
 | lør. 26.12. | Hjemreise (2. juledag) |
@@ -55,9 +55,9 @@ Full oversikt: [Nedtelling](../tidsplan/nedtelling.md)
 | Rolle | Hvem | Ansvar |
 |---|---|---|
 | Prosjektledere | Aleks og Sunni | Helhetlig plan, prioriteringer og beslutninger |
-| Arbeidsstrømansvarlige | Se [Arbeidsstrømmer](arbeidsstrommer.md) | Leverer sin del og holder status oppdatert |
-| Kontaktperson familie Øyen Aas | [TBD] | Videreformidler og samler inn svar |
-| Kontaktperson familie Stangeland | [TBD] | Videreformidler og samler inn svar |
+| Kontaktperson familie Øyen Aas | Sunni | Videreformidler og samler inn svar (B-012) |
+| Kontaktperson familie Stangeland | Aleks | Videreformidler og samler inn svar (B-012) |
+| Ansvarlige for enkeltoppgaver | Se [Oppgaver](oppgaver.md) | Gjør oppgaven sin innen fristen og sier fra når den er gjort |
 
 ## Arbeidsform
 

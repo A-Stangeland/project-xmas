@@ -1,21 +1,30 @@
 # Arbeidsstrømmer
 
 !!! abstract "Kort fortalt"
-    - Arbeidet er delt i **7 arbeidsstrømmer**, hver med **én ansvarlig**.
-    - Den ansvarlige sørger for at oppgavene i strømmen blir gjort og at status er oppdatert.
-    - Ansvarlige er ikke fordelt ennå: [TBD].
+    - Arbeidet er delt i **7 arbeidsstrømmer**. **Aleks og Sunni deler alle** (B-012).
+    - Ansvaret er delt per familie: **Aleks følger opp Stangeland**, og **Sunni følger opp Øyen Aas**.
+    - Alt skal være avklart innen **fre. 18.12.** (B-013).
 
 ## Oversikt
 
-| Arbeidsstrøm | Ansvarlig | Leveranse | Side | Status |
-|---|---|---|---|---|
-| **Reise** | [TBD] | Bekreftet reiseplan for alle reisefølger | [Reise](../reise.md) | 🟡 Pågår |
-| **Hytter og soveplasser** | [TBD] | Fordeling av familier, rom og senger | [Hytter](../hytter.md) | 🟡 Pågår |
-| **Mat og måltider** | [TBD] | Måltidsplan med ansvarlig per måltid | [Måltidsplan](../mat/maltidsplan.md) | 🟡 Pågår |
-| **Innkjøp** | [TBD] | Fordelt handleliste, handlet før og etter ankomst | [Handleliste](../mat/handleliste.md) | 🟡 Pågår |
-| **Pakkeliste** | [TBD] | Pakkeliste for personer og for hver hytte | [Pakkeliste](../pakkeliste.md) | 🟡 Pågår |
-| **Program og aktiviteter** | [TBD] | Dag-for-dag-program | [Program](../tidsplan/program.md) | 🟡 Pågår |
-| **Kommunikasjon** | [TBD] | Familien er informert og svar er samlet inn | [Hjem](../index.md) | 🟡 Pågår |
+| Arbeidsstrøm | Leveranse | Side | Status |
+|---|---|---|---|
+| **Reise** | Bekreftet reiseplan for alle reisefølger | [Reise](../reise.md) | 🟡 Pågår |
+| **Hytter og soveplasser** | Fordeling av familier, rom og senger | [Hytter](../hytter.md) | 🟡 Pågår |
+| **Mat og måltider** | Måltidsplan med ansvarlig per måltid | [Måltidsplan](../mat/maltidsplan.md) | 🟡 Pågår |
+| **Innkjøp** | Fordelt handleliste, handlet før og etter ankomst | [Handleliste](../mat/handleliste.md) | 🟡 Pågår |
+| **Pakkeliste** | Pakkeliste for personer og for hver hytte | [Pakkeliste](../pakkeliste.md) | 🟡 Pågår |
+| **Program og aktiviteter** | Dag-for-dag-program | [Program](../tidsplan/program.md) | 🟡 Pågår |
+| **Kommunikasjon** | Familien er informert og svar er samlet inn | [Hjem](../index.md) | 🟡 Pågår |
+
+## Hvem følger opp hvem
+
+| Familie | Følges opp av | Hytte |
+|---|---|---|
+| Stangeland | Aleks | Hytte 2 |
+| Øyen Aas | Sunni | Hytte 1 |
+
+Enkeltoppgaver kan likevel ha én navngitt ansvarlig, for eksempel Nils (kaffemaskin) eller Nina (veggis-alternativ). Se [Oppgaver](oppgaver.md).
 
 ## Ansvar per arbeidsstrøm
 
