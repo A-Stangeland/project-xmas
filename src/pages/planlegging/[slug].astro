@@ -1,0 +1,17 @@
+---
+import { getCollection, render } from 'astro:content';
+import Page from '../../layouts/Page.astro';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const sider = await getCollection('planlegging');
+  return sider.filter((p) => p.id !== 'oversikt').map((p) => ({ params: { slug: p.id }, props: { entry: p } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<Page title={entry.data.title} current="planlegging" eyebrow="Planlegging" kortFortalt={entry.data.kortFortalt} sources={[entry.filePath!]}>
+  <p style="margin-top:1rem"><a href={url('/planlegging/')}>← Til Planlegging</a></p>
+  <div class="prose wide"><Content /></div>
+</Page>

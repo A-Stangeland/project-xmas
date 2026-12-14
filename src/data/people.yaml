@@ -1,0 +1,19 @@
+# Alle som er med. Brukes av «Hvem er du?», «Min side» og romfordelingen på Hytter.
+# navn: fornavn slik det vises i velgeren.
+# familie: brukes til å finne oppgaver som er gitt til hele familien (f.eks. «Stangeland»).
+# rom: må stemme med et rom i cabins.yaml.
+# reisefolge: må stemme med «navn» i travel.yaml.
+
+# Øyen Aas
+- { id: nils, navn: Nils, familie: Øyen Aas, hytte: Hytte 1, rom: Nils, reisefolge: Øyen Aas }
+- { id: kristin, navn: Kristin, familie: Øyen Aas, hytte: Hytte 1, rom: Kristin og Johanne, reisefolge: Øyen Aas }
+- { id: johanne, navn: Johanne, familie: Øyen Aas, hytte: Hytte 1, rom: Kristin og Johanne, reisefolge: Øyen Aas }
+- { id: sunni, navn: Sunni, familie: Øyen Aas, hytte: Hytte 1, rom: Aleks og Sunni, reisefolge: Aleks og Sunni }
+
+# Stangeland
+- { id: ole, navn: Ole, familie: Stangeland, hytte: Hytte 2, rom: Ole og Biljana, reisefolge: Stangeland }
+- { id: biljana, navn: Biljana, familie: Stangeland, hytte: Hytte 2, rom: Ole og Biljana, reisefolge: Stangeland }
+- { id: petter, navn: Petter, familie: Stangeland, hytte: Hytte 2, rom: Petter og Yudi, reisefolge: Stangeland }
+- { id: nina, navn: Nina, familie: Stangeland, hytte: Hytte 2, rom: Nina, reisefolge: Stangeland }
+- { id: yudi, navn: Yudi, familie: Stangeland, hytte: Hytte 2, rom: Petter og Yudi, reisefolge: Stangeland }
+- { id: aleks, navn: Aleks, familie: Stangeland, hytte: Hytte 1, rom: Aleks og Sunni, reisefolge: Aleks og Sunni }

@@ -1,0 +1,16 @@
+---
+import { render } from 'astro:content';
+import Page from '../layouts/Page.astro';
+import TodoList from '../islands/TodoList';
+import { page, people } from '../lib/data';
+
+const entry = await page('pakkeliste');
+const { Content } = await render(entry);
+const ppl = await people();
+---
+<Page title="Pakkeliste" current="pakkeliste" eyebrow="Husk å ta med" kortFortalt={entry.data.kortFortalt} sources={[entry.filePath!]}>
+  <h2>Felles utstyr</h2>
+  <p class="muted" style="margin-top:-.4rem">Hver ting har en ansvarlig. Kryss av når den er pakket i bilen.</p>
+  <TodoList client:only="preact" lists={['felles']} people={ppl} showFilters showListHeadings={false} />
+  <div class="prose card" style="margin-top:1.5rem"><Content /></div>
+</Page>

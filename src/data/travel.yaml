@@ -1,0 +1,37 @@
+# Reisefølger. «navn» må stemme med «reisefolge» i people.yaml.
+- id: oyen-aas
+  navn: Øyen Aas
+  personer: "3 (kanskje 4)"
+  fra: "[TBD]"
+  avreise: tir. 22.12.
+  ankomst: "[TBD]"
+  transport: "[TBD]"
+  til: Hytte 1
+  kontakt: Sunni
+  hjemreise: lør. 26.12.
+  hjemreiseTransport: "[TBD]"
+  status: pagar
+- id: aleks-og-sunni
+  navn: Aleks og Sunni
+  personer: "2"
+  fra: "[TBD]"
+  avreise: tir. 22.12.
+  ankomst: "[TBD]"
+  transport: "[TBD]"
+  til: Hytte 1
+  kontakt: Aleks og Sunni
+  hjemreise: lør. 26.12.
+  hjemreiseTransport: "[TBD]"
+  status: pagar
+- id: stangeland
+  navn: Stangeland
+  personer: "5"
+  fra: "[TBD]"
+  avreise: tir. 22.12.
+  ankomst: "[TBD]"
+  transport: "[TBD]"
+  til: Hytte 2
+  kontakt: Aleks
+  hjemreise: lør. 26.12.
+  hjemreiseTransport: "[TBD]"
+  status: pagar

@@ -18,23 +18,30 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
-          fetch-depth: 0 # needed for "Sist oppdatert" (git-revision-date plugin)
+          fetch-depth: 0 # needed for "Sist oppdatert" (git log per file)
 
-      - uses: astral-sh/setup-uv@v10.4.2 # no floating major tag; pin exact
+      - uses: actions/setup-node@v7.2.0
         with:
-          enable-cache: true
+          node-version: 24
+          cache: npm
 
       - name: Install dependencies
-        run: uv sync --frozen
+        run: npm ci
 
-      - name: Build site (strict)
-        run: uv run mkdocs build --strict
+      - name: Type-check and build
+        run: npm run build
+        env:
+          # Public by design: access to the to-do data is enforced by RLS in Supabase.
+          # Set under Settings → Secrets and variables → Actions → Variables.
+          PUBLIC_SUPABASE_URL: ${{ vars.PUBLIC_SUPABASE_URL }}
+          PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
+          PUBLIC_FAMILY_EMAIL: ${{ vars.PUBLIC_FAMILY_EMAIL }}
 
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@v5.0.0
         with:
-          path: site
+          path: dist
 
   deploy:
     needs: build
@@ -44,4 +51,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v5.0.1

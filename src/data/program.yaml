@@ -1,0 +1,43 @@
+# Program dag for dag. Tidspunktene er omtrentlige. Bruk "[TBD]" når tiden ikke er satt.
+- id: "2026-12-22"
+  dato: "2026-12-22"
+  navn: Ankomst
+  kort: tir. 22.12.
+  hendelser:
+    - { tid: "[TBD]", hva: Ankomst og innsjekk, hvor: Begge hytter, hvem: Alle }
+    - { tid: "[TBD]", hva: Middag, hvor: Hytte 1, hvem: Alle }
+- id: "2026-12-23"
+  dato: "2026-12-23"
+  navn: Lille julaften
+  kort: ons. 23.12.
+  hendelser:
+    - { tid: "[TBD]", hva: Pynte juletreet, hvor: Hytte 1, hvem: Kristin og Nils tar med treet }
+    - { tid: "[TBD]", hva: "Aperitif: spekemat, ostefat og vin chaud", hvor: Hytte 1, hvem: Alle }
+    - { tid: "[TBD]", hva: Risengrynsgrøt, hvor: Hytte 1, hvem: Alle }
+    - { tid: "[TBD]", hva: Rakfisk, hvor: Hytte 1, hvem: Nils tar med }
+- id: "2026-12-24"
+  dato: "2026-12-24"
+  navn: Julaften
+  kort: tor. 24.12.
+  hendelser:
+    - { tid: "[TBD]", hva: Frokost, hvor: "[TBD]", hvem: "[TBD]" }
+    - { tid: "[TBD]", hva: Kirke (valgfritt), hvor: "[TBD]", hvem: "[TBD]" }
+    - { tid: "[TBD]", hva: Champagne og amuse-bouche, hvor: Hytte 1, hvem: "[TBD] hvem som tar med (R-010)" }
+    - { tid: "[TBD]", hva: Julemiddag, hvor: Hytte 1, hvem: Alle }
+    - { tid: "[TBD]", hva: Gaver, hvor: Hytte 1, hvem: Alle }
+- id: "2026-12-25"
+  dato: "2026-12-25"
+  navn: 1. juledag
+  kort: fre. 25.12.
+  hendelser:
+    - { tid: "[TBD]", hva: Stor julebrunsj (rester fra julaften), hvor: Hytte 1, hvem: Alle }
+    - { tid: "[TBD]", hva: Kanelknuter, hvor: Hytte 1, hvem: Aleks }
+    - { tid: "[TBD]", hva: Tomatsuppe og ostesmørbrød, hvor: Hytte 1, hvem: Aleks har suppen med frossen }
+- id: "2026-12-26"
+  dato: "2026-12-26"
+  navn: 2. juledag
+  kort: lør. 26.12.
+  hendelser:
+    - { tid: "[TBD]", hva: Digg frokost, hvor: Hytte 1, hvem: Stangeland har handlet inn }
+    - { tid: "[TBD]", hva: Rydding og vask, hvor: Begge hytter, hvem: Alle }
+    - { tid: "[TBD]", hva: Utsjekk og hjemreise, hvor: "", hvem: Alle }

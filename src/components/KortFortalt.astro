@@ -1,0 +1,13 @@
+---
+import { inline } from '../lib/inline';
+interface Props {
+  punkter: string[];
+}
+const { punkter } = Astro.props;
+---
+<section class="kort-fortalt" aria-label="Kort fortalt">
+  <p class="label"><span aria-hidden="true">✨</span> Kort fortalt</p>
+  <ul>
+    {punkter.map((p) => <li set:html={inline(p)} />)}
+  </ul>
+</section>

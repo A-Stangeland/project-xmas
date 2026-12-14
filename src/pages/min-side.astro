@@ -1,0 +1,16 @@
+---
+import Page from '../layouts/Page.astro';
+import MyPage from '../islands/MyPage';
+import { cabins, days, page, people, travel } from '../lib/data';
+
+const entry = await page('min-side');
+const ppl = await people();
+const hytter = (await cabins()).map((c) => ({ id: c.id, navn: c.navn, kortnavn: c.kortnavn, rom: c.rom }));
+---
+<Page title="Min side" current="min-side" eyebrow="Det som gjelder deg" kortFortalt={entry.data.kortFortalt} sources={[entry.filePath!]}>
+  <div style="margin-top:1.4rem">
+    <MyPage client:only="preact" people={ppl} travel={await travel()} cabins={hytter} days={await days()}>
+      <p slot="fallback" class="muted">Laster …</p>
+    </MyPage>
+  </div>
+</Page>

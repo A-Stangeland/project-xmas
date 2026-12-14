@@ -1,0 +1,34 @@
+---
+import Base from './Base.astro';
+import KortFortalt from '../components/KortFortalt.astro';
+import { lastUpdated } from '../lib/lastUpdated';
+
+interface Props {
+  title: string;
+  kortFortalt: string[];
+  current?: string;
+  eyebrow?: string;
+  lede?: string;
+  /** Filen(e) innholdet kommer fra, for «Sist oppdatert». */
+  sources?: string[];
+  wide?: boolean;
+}
+
+const { title, kortFortalt, current, eyebrow, lede, sources = [], wide = false } = Astro.props;
+const updated = lastUpdated(sources);
+const editPath = sources[0];
+---
+<Base title={title} current={current} eyebrow={eyebrow} heading={title} lede={lede}>
+  <div class="lift">
+    <KortFortalt punkter={kortFortalt} />
+  </div>
+  <div class:list={['page-body', { wide }]}>
+    <slot />
+  </div>
+  <p class="page-meta">
+    {updated && <span>Sist oppdatert: {updated}</span>}
+    {editPath && (
+      <a href={`https://github.com/A-Stangeland/project-xmas/edit/main/${editPath}`}>Rediger på GitHub</a>
+    )}
+  </p>
+</Base>

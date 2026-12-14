@@ -1,0 +1,50 @@
+# Fakta om hyttene. Adresse, nøkkelkode og wifi skal ALDRI stå her (se AGENTS.md §4.6).
+- id: hytte-1
+  navn: Hytte 1
+  eier: Thor Gjermund
+  kortnavn: Thor Gjermunds hytte
+  beskrivelse: "Øyen Aas + Aleks og Sunni · 4 soverom · samlingssted, middag og badstue"
+  fakta:
+    - { label: Hvem bor her, verdi: "Øyen Aas (3, kanskje 4) + Aleks og Sunni" }
+    - { label: Antall personer, verdi: "5 (kanskje 6, se R-008)" }
+    - { label: Soverom, verdi: "4" }
+    - { label: Sengeplasser, verdi: "[TBD]" }
+    - { label: Brukes til, verdi: "Middag, samling, overnatting" }
+    - { label: Innsjekk, verdi: "[TBD: tid]" }
+    - { label: Utsjekk, verdi: "[TBD: tid]" }
+    - { label: Sengetøy og håndklær, verdi: "Ta med eget. Det er også noe på hytta." }
+    - { label: Badstue, verdi: "Ja" }
+    - { label: Kjøleskap og fryser, verdi: "Stort kjøleskap og fryser" }
+    - { label: Kaffemaskin, verdi: "[TBD: trolig presskanne. Nils sjekker med Thor Gjermund.]" }
+    - { label: Vask ved utreise, verdi: "[TBD: selv / inkludert]" }
+    - { label: Kontaktperson, verdi: "[TBD]" }
+  rom:
+    - { navn: Nils, personer: 1, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
+    - { navn: Kristin og Johanne, personer: 2, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
+    - { navn: Aleks og Sunni, personer: 2, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
+    - { navn: Ekstra rom, personer: 1, seng: "[TBD: dobbeltseng eller to enkeltsenger]", merknad: "Til én til fra Øyen Aas, hvis hen blir med (R-008)" }
+  fasiliteter: "Badstue. Stort kjøleskap og fryser. Kaffe: [TBD, trolig presskanne]."
+- id: hytte-2
+  navn: Hytte 2
+  eier: Torgeir og Lilla
+  kortnavn: Torgeir og Lillas hytte
+  beskrivelse: "Stangeland · 3 soverom · mest til overnatting"
+  fakta:
+    - { label: Hvem bor her, verdi: "Stangeland (5)" }
+    - { label: Antall personer, verdi: "5" }
+    - { label: Soverom, verdi: "3" }
+    - { label: Sengeplasser, verdi: "[TBD]" }
+    - { label: Brukes til, verdi: "Mest overnatting" }
+    - { label: Innsjekk, verdi: "[TBD: tid]" }
+    - { label: Utsjekk, verdi: "[TBD: tid]" }
+    - { label: Sengetøy og håndklær, verdi: "Ta med eget. Det er også noe på hytta." }
+    - { label: Badstue, verdi: "Vi bruker badstua på Hytte 1." }
+    - { label: Kjøleskap og fryser, verdi: "Kjøleskap. Trolig fryser [TBD: bekreft]." }
+    - { label: Kaffemaskin, verdi: "[TBD]" }
+    - { label: Vask ved utreise, verdi: "[TBD]" }
+    - { label: Kontaktperson, verdi: "[TBD]" }
+  rom:
+    - { navn: Nina, personer: 1, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
+    - { navn: Ole og Biljana, personer: 2, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
+    - { navn: Petter og Yudi, personer: 2, seng: "[TBD: dobbeltseng eller to enkeltsenger]" }
+  fasiliteter: "Kjøleskap, trolig også fryser [TBD: bekreft]. Badstua og samlingsstedet er på Hytte 1."

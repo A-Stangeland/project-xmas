@@ -1,0 +1,85 @@
+---
+import { render } from 'astro:content';
+import Page from '../layouts/Page.astro';
+import Inline from '../components/Inline.astro';
+import StatusBadge from '../components/StatusBadge.astro';
+import TodoList from '../islands/TodoList';
+import { days, page, people, DATA_FILES } from '../lib/data';
+import type { Status } from '../lib/status';
+
+const entry = await page('mat');
+const { Content } = await render(entry);
+const alle = (await days()).filter((d) => d.maltider.length);
+const ppl = await people();
+---
+<Page
+  title="Mat"
+  current="mat"
+  eyebrow="Måltidsplan og handleliste"
+  kortFortalt={entry.data.kortFortalt}
+  sources={[entry.filePath!, DATA_FILES.meals]}
+>
+  <div class="prose"><Content /></div>
+
+  <h2>Plan per dag</h2>
+  <nav class="day-nav" aria-label="Dager">
+    {alle.map((d) => <a href={`#${d.dato}`} data-date={d.dato}>{d.navn}</a>)}
+  </nav>
+  <div class="grid">
+    {alle.map((d) => (
+      <section class="card day-card" id={d.dato} data-date={d.dato}>
+        <div class="day-head">
+          <h3>{d.navn}</h3>
+          <span class="muted">{d.kort}</span>
+          <span class="today-pill">I dag</span>
+        </div>
+        <ul class="meal-list">
+          {d.maltider.map((m) => (
+            <li>
+              <div class="meal-top">
+                <span class="meal-name">{m.maltid}</span>
+                <StatusBadge status={m.status as Status} />
+              </div>
+              <div class="what"><Inline text={m.hva} /></div>
+              <div class="meta">🏡 <Inline text={m.hvor} /> · 👤 <Inline text={m.ansvarlig} /></div>
+            </li>
+          ))}
+        </ul>
+        {d.retter.length > 0 && (
+          <details class="dishes">
+            <summary>Retter og hvem som ordner hva ({d.retter.length})</summary>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Rett</th><th>Detaljer</th><th>Ansvarlig</th><th>Status</th></tr></thead>
+                <tbody>
+                  {d.retter.map((r) => (
+                    <tr>
+                      <td><strong>{r.rett}</strong></td>
+                      <td><Inline text={r.detaljer} /></td>
+                      <td><Inline text={r.ansvarlig} /></td>
+                      <td><StatusBadge status={r.status as Status} /></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        )}
+      </section>
+    ))}
+  </div>
+
+  <div class="section-title" id="handleliste">
+    <h2>Handleliste</h2>
+  </div>
+  <p class="muted" style="margin-top:-.4rem">
+    Felles liste: kryss av når noe er kjøpt. Noe kjøpes hjemmefra og noe nær hytta, og butikkene kan ha korte åpningstider i høytiden (R-003).
+  </p>
+  <TodoList client:only="preact" lists={['handle']} people={ppl} showFilters showListHeadings={false} />
+</Page>
+
+<script>
+  import { todayIso } from '../lib/dates';
+  const today = todayIso();
+  document.querySelectorAll<HTMLElement>(`[data-date="${today}"]`).forEach((el) => el.classList.add('today'));
+</script>

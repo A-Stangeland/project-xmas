@@ -1,0 +1,14 @@
+---
+import { url } from '../lib/url';
+interface Props {
+  href: string;
+  emoji: string;
+  title: string;
+  sub: string;
+}
+const { href, emoji, title, sub } = Astro.props;
+---
+<a class="card link-card" href={url(href)}>
+  <span class="emoji" aria-hidden="true">{emoji}</span>
+  <span><strong>{title}</strong><span class="sub">{sub}</span></span>
+</a>

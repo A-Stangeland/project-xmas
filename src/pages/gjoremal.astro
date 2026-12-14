@@ -1,0 +1,18 @@
+---
+import Page from '../layouts/Page.astro';
+import TodoList from '../islands/TodoList';
+import { page, people } from '../lib/data';
+import { LISTS, type TodoList as ListKey } from '../lib/supabase';
+
+const entry = await page('gjoremal');
+const ppl = await people();
+const order: ListKey[] = ['oppgaver', 'handle', 'felles', 'opphold'];
+---
+<Page title="Gjøremål" current="gjoremal" eyebrow="Felles liste for alle" kortFortalt={entry.data.kortFortalt} sources={[entry.filePath!]}>
+  <nav class="day-nav" aria-label="Lister" style="margin-top:1.2rem">
+    {order.map((l) => <a href={`#liste-${l}`}>{LISTS[l].ikon} {LISTS[l].tittel}</a>)}
+  </nav>
+  <TodoList client:only="preact" lists={order} people={ppl} showFilters>
+    <p slot="fallback" class="muted">Henter listen …</p>
+  </TodoList>
+</Page>

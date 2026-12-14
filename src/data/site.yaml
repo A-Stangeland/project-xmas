@@ -1,0 +1,10 @@
+# Nøkkelinfo som brukes på forsiden, i nedtellingen og i «I dag»-visningen.
+# Datoer skrives ÅÅÅÅ-MM-DD.
+hovedinfo:
+  tittel: Juleplan 2026
+  sted: Mylla i Jevnaker
+  avreise: "2026-12-22"
+  hjemreise: "2026-12-26"
+  planleggingsfrist: "2026-12-18"
+  antall: "10 personer (11 hvis én til fra Øyen Aas blir med, se R-008)"
+  prosjektledere: "Aleks (følger opp Stangeland) og Sunni (følger opp Øyen Aas)"

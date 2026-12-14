@@ -1,0 +1,60 @@
+---
+import { render } from 'astro:content';
+import Page from '../layouts/Page.astro';
+import Inline from '../components/Inline.astro';
+import { cabins, page, DATA_FILES } from '../lib/data';
+
+const entry = await page('hytter');
+const { Content } = await render(entry);
+const hytter = await cabins();
+const labels = hytter[0].fakta.map((f) => f.label);
+---
+<Page
+  title="Hytter"
+  current="hytter"
+  eyebrow="Hvem sover hvor"
+  kortFortalt={entry.data.kortFortalt}
+  sources={[entry.filePath!, DATA_FILES.cabins, DATA_FILES.people]}
+>
+  <div class="grid two" style="margin-top:1.4rem">
+    {hytter.map((h) => (
+      <section class="card cabin" id={h.id}>
+        <h2>🏡 {h.navn}</h2>
+        <p class="muted" style="margin-top:-.4rem">{h.kortnavn} · <Inline text={h.beskrivelse} /></p>
+        <h3>Soverom</h3>
+        <ul class="rooms">
+          {h.rom.map((r) => {
+            return (
+              <li>
+                <strong>{r.navn}</strong>
+                {r.merknad && <span class="muted small"> · {r.merknad}</span>}
+                <br />
+                <span class="muted small">🛏️ <Inline text={r.seng} /></span>
+              </li>
+            );
+          })}
+        </ul>
+        <p class="small"><strong>Fasiliteter:</strong> <Inline text={h.fasiliteter} /></p>
+      </section>
+    ))}
+  </div>
+
+  <h2>Oversikt</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th></th>{hytter.map((h) => <th>{h.navn}</th>)}</tr>
+      </thead>
+      <tbody>
+        {labels.map((label) => (
+          <tr>
+            <th>{label}</th>
+            {hytter.map((h) => <td><Inline text={h.fakta.find((f) => f.label === label)?.verdi ?? ''} /></td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose"><Content /></div>
+</Page>

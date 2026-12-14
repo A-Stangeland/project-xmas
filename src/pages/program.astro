@@ -1,0 +1,63 @@
+---
+import { render } from 'astro:content';
+import Page from '../layouts/Page.astro';
+import Inline from '../components/Inline.astro';
+import { days, page, DATA_FILES } from '../lib/data';
+import { url } from '../lib/url';
+
+const entry = await page('program');
+const { Content } = await render(entry);
+const alle = await days();
+---
+<Page
+  title="Program"
+  current="program"
+  eyebrow="Dag for dag"
+  kortFortalt={entry.data.kortFortalt}
+  sources={[entry.filePath!, DATA_FILES.program]}
+>
+  <nav class="day-nav" aria-label="Dager" style="margin-top:1.2rem">
+    {alle.map((d) => <a href={`#${d.dato}`} data-date={d.dato}>{d.navn}</a>)}
+  </nav>
+
+  <div class="grid" style="margin-top:.4rem">
+    {alle.map((d) => (
+      <section class="card day-card" id={d.dato} data-date={d.dato}>
+        <div class="day-head">
+          <h2>{d.navn}</h2>
+          <span class="muted">{d.kort}</span>
+          <span class="today-pill">I dag</span>
+        </div>
+        <ul class="timeline">
+          {d.hendelser.map((h) => (
+            <li>
+              <span class="time"><Inline text={h.tid} /></span>
+              <span>
+                <span class="what"><Inline text={h.hva} /></span>
+                {(h.hvor || h.hvem) && (
+                  <>
+                    <br />
+                    <span class="meta"><Inline text={[h.hvor, h.hvem].filter(Boolean).join(' · ')} /></span>
+                  </>
+                )}
+              </span>
+            </li>
+          ))}
+        </ul>
+        {d.maltider.length > 0 && (
+          <p class="small muted" style="margin:.6rem 0 0">
+            🍽️ {d.maltider.map((m) => m.maltid).join(', ')} · <a href={url(`/mat/#${d.dato}`)}>Se maten</a>
+          </p>
+        )}
+      </section>
+    ))}
+  </div>
+
+  <div class="prose"><Content /></div>
+</Page>
+
+<script>
+  import { todayIso } from '../lib/dates';
+  const today = todayIso();
+  document.querySelectorAll<HTMLElement>(`[data-date="${today}"]`).forEach((el) => el.classList.add('today'));
+</script>

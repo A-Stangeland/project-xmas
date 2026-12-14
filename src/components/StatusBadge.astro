@@ -1,0 +1,8 @@
+---
+import { STATUS, type Status } from '../lib/status';
+interface Props {
+  status: Status;
+}
+const { status } = Astro.props;
+---
+<span class={`badge ${status}`}>{STATUS[status].label}</span>

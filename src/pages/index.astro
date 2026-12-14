@@ -1,0 +1,89 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import KortFortalt from '../components/KortFortalt.astro';
+import LinkCard from '../components/LinkCard.astro';
+import TodayView from '../islands/TodayView';
+import TodoList from '../islands/TodoList';
+import WhoAmI from '../islands/WhoAmI';
+import { site, people, days, page } from '../lib/data';
+import { shortDate } from '../lib/dates';
+import { url } from '../lib/url';
+
+const s = await site();
+const ppl = await people();
+const alleDager = await days();
+const entry = await page('hjem');
+const { Content } = await render(entry);
+---
+<Base
+  title="Juleplan 2026"
+  current="hjem"
+  compact={false}
+  eyebrow={`${s.sted} · ${shortDate(s.avreise)} – ${shortDate(s.hjemreise)}`}
+  heading="God jul på hytta! 🎄"
+  lede="Familiene Øyen Aas og Stangeland feirer jul sammen. Her finner du alt du trenger å vite."
+>
+  <div class="lift">
+    <TodayView
+      client:only="preact"
+      avreise={s.avreise}
+      hjemreise={s.hjemreise}
+      planleggingsfrist={s.planleggingsfrist}
+      days={alleDager}
+    >
+      <div slot="fallback" class="today today-skeleton"></div>
+    </TodayView>
+  </div>
+
+  <div style="margin-top:1.2rem">
+    <KortFortalt punkter={entry.data.kortFortalt} />
+  </div>
+
+  <h2>Snarveier</h2>
+  <div class="grid three">
+    <LinkCard href="/program/" emoji="📅" title="Program" sub="Hva som skjer hver dag på hytta" />
+    <LinkCard href="/mat/" emoji="🍽️" title="Mat" sub="Hva vi spiser, og hvem som lager det" />
+    <LinkCard href="/gjoremal/" emoji="✅" title="Gjøremål" sub="Felles liste: handling, utstyr og oppgaver" />
+    <LinkCard href="/pakkeliste/" emoji="🧳" title="Pakkeliste" sub="Hva du må huske å ta med" />
+    <LinkCard href="/hytter/" emoji="🏡" title="Hytter" sub="Hvem sover hvor" />
+    <LinkCard href="/reise/" emoji="🚗" title="Reise" sub="Hvem reiser når, og hvordan" />
+  </div>
+
+  <div class="section-title">
+    <h2>Dine gjøremål</h2>
+    <a href={url('/min-side/')}>Min side →</a>
+  </div>
+  <TodoList
+    client:only="preact"
+    lists={['oppgaver', 'handle', 'felles', 'opphold']}
+    people={ppl}
+    onlyMine
+    hideDone
+    allowAdd={false}
+    showListHeadings={false}
+    limit={6}
+    emptyText="Ingenting står på deg akkurat nå. 🎅"
+  />
+  <noscript><p class="muted">Slå på JavaScript for å se gjøremålene.</p></noscript>
+
+  <details class="card who-card" style="margin-top:1rem">
+    <summary><strong>Hvem er du?</strong> <span class="muted small">Velg navnet ditt for å se det som gjelder deg</span></summary>
+    <div style="margin-top:.8rem"><WhoAmI client:load people={ppl} variant="picker" /></div>
+  </details>
+
+  <h2>Nøkkelinfo</h2>
+  <div class="table-wrap">
+    <table>
+      <tbody>
+        <tr><th>Hvor</th><td>{s.sted} (eksakt adresse deles i familiechatten)</td></tr>
+        <tr><th>Når</th><td>{shortDate(s.avreise)} – {shortDate(s.hjemreise)} (2. juledag)</td></tr>
+        <tr><th>Hytte 1</th><td>Thor Gjermunds · Øyen Aas + Aleks og Sunni · 4 soverom · middag og samlingssted</td></tr>
+        <tr><th>Hytte 2</th><td>Torgeir og Lillas · Stangeland · 3 soverom · mest til overnatting</td></tr>
+        <tr><th>Antall</th><td>{s.antall}</td></tr>
+        <tr><th>Spørsmål?</th><td>{s.prosjektledere}. Ta det i familiechatten.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose"><Content /></div>
+</Base>

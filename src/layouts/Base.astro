@@ -1,0 +1,219 @@
+---
+import '@fontsource-variable/fraunces';
+import '@fontsource-variable/inter';
+import '../styles/global.css';
+import { getCollection } from 'astro:content';
+import Scene from '../components/Scene.astro';
+import PasswordGate from '../islands/PasswordGate';
+import WhoAmI from '../islands/WhoAmI';
+import { url } from '../lib/url';
+import { AUTH_STORAGE_KEY, isConfigured } from '../lib/supabase';
+
+interface Props {
+  title: string;
+  /** Nøkkel for menyen, f.eks. 'program'. */
+  current?: string;
+  eyebrow?: string;
+  heading?: string;
+  lede?: string;
+  /** Lavere toppfelt på undersider. */
+  compact?: boolean;
+  description?: string;
+}
+
+const { title, current = '', eyebrow, heading, lede, compact = true, description } = Astro.props;
+const people = (await getCollection('people')).map((p) => ({ id: p.id, ...p.data }));
+
+const NAV = [
+  { key: 'hjem', href: '/', label: 'Hjem', ico: '🏠' },
+  { key: 'program', href: '/program/', label: 'Program', ico: '📅' },
+  { key: 'mat', href: '/mat/', label: 'Mat', ico: '🍽️' },
+  { key: 'gjoremal', href: '/gjoremal/', label: 'Gjøremål', ico: '✅' },
+  { key: 'pakkeliste', href: '/pakkeliste/', label: 'Pakkeliste', ico: '🧳' },
+  { key: 'hytter', href: '/hytter/', label: 'Hytter', ico: '🏡' },
+  { key: 'reise', href: '/reise/', label: 'Reise', ico: '🚗' },
+  { key: 'min-side', href: '/min-side/', label: 'Min side', ico: '⭐' },
+  { key: 'planlegging', href: '/planlegging/', label: 'Planlegging', ico: '🗂️' },
+];
+const BOTTOM = ['hjem', 'program', 'mat', 'gjoremal'];
+const MORE = NAV.filter((n) => !BOTTOM.includes(n.key));
+const aria = (key: string) => (key === current ? 'page' : undefined);
+const fullTitle = title === 'Juleplan 2026' ? title : `${title} · Juleplan 2026`;
+---
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description ?? 'Felles juleplan for begge familiene: program, mat, gjøremål og pakking.'} />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0c1f2e" />
+    <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+    <script is:inline define:vars={{ configured: isConfigured, authKey: AUTH_STORAGE_KEY }}>
+      // Kjøres før siden tegnes: tema, og lås hvis familien ikke er logget inn på denne enheten.
+      try {
+        var t = localStorage.getItem('juleplan-tema');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        if (configured && !localStorage.getItem(authKey)) document.documentElement.setAttribute('data-locked', '');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <PasswordGate client:load />
+
+    <div class="site-shell">
+      <header class="site-header">
+        <Scene />
+        <div class="container topbar">
+          <a class="brand" href={url('/')}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f3e2a9" d="M12 2 6.5 9H9l-4 6h3.5L4 21h7v1h2v-1h7l-4.5-6H19l-4-6h2.5z" /></svg>
+            Juleplan 2026
+          </a>
+          <nav class="topnav" aria-label="Hovedmeny">
+            {NAV.map((n) => (
+              <a href={url(n.href)} aria-current={aria(n.key)} class={n.key === 'planlegging' ? 'planning' : undefined}>
+                {n.label}
+              </a>
+            ))}
+          </nav>
+          <div class="header-tools">
+            <WhoAmI client:load people={people} variant="chip" />
+            <button class="icon-btn" type="button" id="snow-toggle" aria-pressed="true" title="Snø av/på">❄️</button>
+            <button class="icon-btn" type="button" id="theme-toggle" title="Bytt mellom lys og mørk">🌙</button>
+          </div>
+        </div>
+        {(heading || eyebrow) && (
+          <div class:list={['container hero', { compact }]}>
+            {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+            {heading && <h1>{heading}</h1>}
+            {lede && <p class="lede" set:html={lede} />}
+          </div>
+        )}
+      </header>
+
+      <main class="container">
+        <slot />
+      </main>
+
+      <footer class="site-footer container">
+        Laget med kjærlighet til begge familiene 🎄 ·
+        <a href={url('/planlegging/')}>Planlegging</a> ·
+        <a href="https://github.com/A-Stangeland/project-xmas">Kildekode</a>
+      </footer>
+
+      <nav class="bottom-nav" aria-label="Meny">
+        {NAV.filter((n) => BOTTOM.includes(n.key)).map((n) => (
+          <a href={url(n.href)} aria-current={aria(n.key)}>
+            <span class="ico" aria-hidden="true">{n.ico}</span>
+            {n.label}
+          </a>
+        ))}
+        <details class="more-menu">
+          <summary><span class="ico" aria-hidden="true">☰</span>Mer</summary>
+          <div class="more-panel">
+            {MORE.map((n) => (
+              <>
+                {n.key === 'planlegging' && <hr />}
+                <a href={url(n.href)} aria-current={aria(n.key)}>
+                  <span aria-hidden="true">{n.ico}</span>
+                  {n.label}
+                </a>
+              </>
+            ))}
+          </div>
+        </details>
+      </nav>
+    </div>
+
+    <canvas id="snow" aria-hidden="true"></canvas>
+
+    <script>
+      // Tema
+      const root = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle')!;
+      const isDark = () =>
+        root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      const paintThemeBtn = () => (themeBtn.textContent = isDark() ? '☀️' : '🌙');
+      paintThemeBtn();
+      themeBtn.addEventListener('click', () => {
+        const next = isDark() ? 'light' : 'dark';
+        root.dataset.theme = next;
+        localStorage.setItem('juleplan-tema', next);
+        paintThemeBtn();
+      });
+
+      // Lukk «Mer»-menyen når man trykker utenfor
+      const more = document.querySelector<HTMLDetailsElement>('.more-menu');
+      document.addEventListener('click', (e) => {
+        if (more?.open && !more.contains(e.target as Node)) more.open = false;
+      });
+
+      // Snø: rolig snøfall. Av som standard hvis brukeren har valgt redusert bevegelse.
+      const canvas = document.getElementById('snow') as HTMLCanvasElement;
+      const ctx = canvas.getContext('2d')!;
+      const snowBtn = document.getElementById('snow-toggle')!;
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const stored = localStorage.getItem('juleplan-sno');
+      let on = stored ? stored === 'på' : !reduced;
+      let flakes: { x: number; y: number; r: number; s: number; d: number }[] = [];
+      let raf = 0;
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = innerWidth * dpr;
+        canvas.height = innerHeight * dpr;
+        canvas.style.width = innerWidth + 'px';
+        canvas.style.height = innerHeight + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const n = Math.round(Math.min(90, (innerWidth * innerHeight) / 16000));
+        flakes = Array.from({ length: n }, () => ({
+          x: Math.random() * innerWidth,
+          y: Math.random() * innerHeight,
+          r: Math.random() * 2.2 + 0.8,
+          s: Math.random() * 0.5 + 0.25,
+          d: Math.random() * Math.PI * 2,
+        }));
+      }
+      function tick() {
+        ctx.clearRect(0, 0, innerWidth, innerHeight);
+        ctx.fillStyle = 'rgba(255,255,255,0.85)';
+        for (const f of flakes) {
+          f.y += f.s;
+          f.d += 0.01;
+          f.x += Math.sin(f.d) * 0.3;
+          if (f.y > innerHeight + 4) {
+            f.y = -4;
+            f.x = Math.random() * innerWidth;
+          }
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        raf = requestAnimationFrame(tick);
+      }
+      function apply() {
+        snowBtn.setAttribute('aria-pressed', String(on));
+        snowBtn.style.opacity = on ? '1' : '0.55';
+        cancelAnimationFrame(raf);
+        if (on) {
+          resize();
+          tick();
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+      snowBtn.addEventListener('click', () => {
+        on = !on;
+        localStorage.setItem('juleplan-sno', on ? 'på' : 'av');
+        apply();
+      });
+      addEventListener('resize', () => on && resize());
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) cancelAnimationFrame(raf);
+        else if (on) tick();
+      });
+      apply();
+    </script>
+  </body>
+</html>

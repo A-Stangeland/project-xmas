@@ -1,0 +1,22 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Page from '../../layouts/Page.astro';
+import LinkCard from '../../components/LinkCard.astro';
+
+const entry = (await getEntry('planlegging', 'oversikt'))!;
+const { Content } = await render(entry);
+const undersider = (await getCollection('planlegging'))
+  .filter((p) => p.id !== 'oversikt')
+  .sort((a, b) => a.data.rekkefolge - b.data.rekkefolge);
+const EMOJI: Record<string, string> = {
+  nedtelling: '⏳', oppgaver: '📋', beslutninger: '⚖️', risiko: '⚠️', arbeidsstrommer: '🧭', mandat: '📜',
+};
+---
+<Page title="Planlegging" current="planlegging" eyebrow="For Aleks og Sunni" kortFortalt={entry.data.kortFortalt} sources={[entry.filePath!]}>
+  <div class="grid three" style="margin-top:1.4rem">
+    {undersider.map((p) => (
+      <LinkCard href={`/planlegging/${p.id}/`} emoji={EMOJI[p.id] ?? '📄'} title={p.data.title} sub={p.data.kortFortalt[0].replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')} />
+    ))}
+  </div>
+  <div class="prose wide"><Content /></div>
+</Page>

@@ -1,0 +1,8 @@
+---
+// Viser tekst fra YAML med **fet**, [lenker](/sti/) og [TBD]-plassholdere.
+import { inline } from '../lib/inline';
+interface Props {
+  text: string;
+}
+---
+<Fragment set:html={inline(Astro.props.text)} />

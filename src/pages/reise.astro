@@ -1,0 +1,33 @@
+---
+import { render } from 'astro:content';
+import Page from '../layouts/Page.astro';
+import Inline from '../components/Inline.astro';
+import StatusBadge from '../components/StatusBadge.astro';
+import { page, travel, DATA_FILES } from '../lib/data';
+
+const entry = await page('reise');
+const { Content } = await render(entry);
+const folger = await travel();
+---
+<Page title="Reise" current="reise" eyebrow="Til og fra hyttene" kortFortalt={entry.data.kortFortalt} sources={[entry.filePath!, DATA_FILES.travel]}>
+  <h2>Reiseplan</h2>
+  <div class="grid three">
+    {folger.map((t) => (
+      <section class="card">
+        <div class="day-head">
+          <h3 style="margin:0">{t.navn}</h3>
+          <StatusBadge status={t.status} />
+        </div>
+        <p class="muted small" style="margin:0 0 .4rem">{t.personer} personer · til {t.til} · kontakt: {t.kontakt}</p>
+        <ul class="plain small">
+          <li><strong>Fra:</strong> <Inline text={t.fra} /></li>
+          <li><strong>Avreise:</strong> <Inline text={t.avreise} /></li>
+          <li><strong>Ankomst:</strong> <Inline text={t.ankomst} /></li>
+          <li><strong>Transport:</strong> <Inline text={t.transport} /></li>
+          <li><strong>Hjem:</strong> <Inline text={t.hjemreise} /> · <Inline text={t.hjemreiseTransport} /></li>
+        </ul>
+      </section>
+    ))}
+  </div>
+  <div class="prose"><Content /></div>
+</Page>
