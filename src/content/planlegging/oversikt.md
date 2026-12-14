@@ -16,6 +16,6 @@ rekkefolge: 0
 | Innkjøp | 🟡 Pågår | Fordelt. Aleks har kjøpt vinen. Handlelisten ligger nå i den delte listen (B-017) |
 | Pakkeliste | 🟡 Pågår | Sengetøy, badetøy, juletre og takkegave på plass |
 | Program og aktiviteter | 🟡 Pågår | Dager fylt inn. Tidspunkter gjenstår |
-| Kommunikasjon | 🟡 Pågår | Ansvar fordelt per familie (B-012). Nytt nettsted med delt gjøremålsliste (B-016, T-019). Deles med familien innen 18.12. |
+| Kommunikasjon | 🟡 Pågår | Ansvar fordelt per familie (B-012). Nytt nettsted med delt gjøremålsliste er i drift (B-016, T-019 ✅). Lenke og familiepassord deles med familien innen 18.12. (T-003). |
 
 **Statusikoner:** ⬜ Ikke startet · 🟡 Pågår · ✅ Ferdig · 🔴 Blokkert

@@ -12,7 +12,7 @@ rekkefolge: 10
 | Når | Milepæl | Ansvarlig | Oppgaver | Status |
 |---|---|---|---|---|
 | man. 14.12. | Nøkkelinfo fylt inn (✅ 11.12.) og ansvar fordelt per familie (B-012) | Prosjektlederne | T-001, T-002 | ✅ Ferdig |
-| fre. 18.12. | Nytt nettsted klart og plan delt med familien (B-016) | Aleks og Sunni | T-019, T-003 | 🟡 Pågår |
+| fre. 18.12. | Nytt nettsted klart (✅ 14.12.) og plan delt med familien (B-016) | Aleks og Sunni | T-019, T-003 | 🟡 Pågår |
 | fre. 18.12. | Datoer, reiseplaner og romfordeling bekreftet | Aleks og Sunni | T-004, T-005, T-012 | 🟡 Pågår |
 | fre. 18.12. | Måltidsplan og allergier klare | Aleks og Sunni | T-006, T-007, T-014, T-015, T-018 | 🟡 Pågår |
 | fre. 18.12. | Handleliste fordelt | Aleks og Sunni | T-008 | 🟡 Pågår |
@@ -30,7 +30,7 @@ rekkefolge: 10
 
 ### Uke 51 (14.–20. des)
 
-- [ ] Sette opp nytt nettsted og delt gjøremålsliste (T-019)
+- [x] Sette opp nytt nettsted og delt gjøremålsliste (T-019)
 - [ ] Bekrefte reiseplaner (T-004)
 - [x] Bekrefte hjemreisedato (T-011)
 - [ ] Avklare antall personer (T-012)

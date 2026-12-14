@@ -31,7 +31,7 @@ rekkefolge: 20
 | T-016 | Ta med juletre (sammen med Nils) | Pakkeliste | Kristin | 22.12. | ⬜ Ikke startet |
 | T-017 | Kjøpe veggis-alternativ, torsk eller nøttestek (R-012) | Innkjøp | Nina | 22.12. | ⬜ Ikke startet |
 | T-018 | Sjekke at hvert måltid har et pescetar-alternativ og et glutenfritt alternativ (B-015) | Mat og måltider | Aleks og Sunni | 18.12. | ⬜ Ikke startet |
-| T-019 | Sette opp nytt nettsted: Supabase-prosjekt, familiekonto og -passord, GitHub-variabler, og bytte publisering fra MkDocs til Astro (B-016, B-017) | Kommunikasjon | Aleks | 18.12. | 🟡 Pågår |
+| T-019 | Sette opp nytt nettsted: Supabase-prosjekt, familiekonto og -passord, GitHub-variabler, og bytte publisering fra MkDocs til Astro (B-016, B-017) | Kommunikasjon | Aleks | 18.12. | ✅ Ferdig |
 
 ## Slik legger du til en oppgave
 
