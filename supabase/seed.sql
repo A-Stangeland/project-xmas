@@ -1,5 +1,5 @@
 -- Engangsimport av listene fra det gamle nettstedet (pakkeliste, handleliste, oppgaver, program).
--- Kjør ÉN gang etter schema.sql. Etter dette er databasen hovedkilden for listene (B-017).
+-- Kjør ÉN gang etter schema.sql. Etter dette er databasen hovedkilden for listene.
 -- Kjører du den to ganger, får du duplikater; da kan du kjøre «delete from public.todos;» først.
 
 insert into public.todos (list, category, title, assignee, cabin, due, done, sort) values
@@ -23,8 +23,8 @@ insert into public.todos (list, category, title, assignee, cabin, due, done, sor
 ('handle', 'Lille julaften', 'Ost (pluss det Sunni tar med fra Frankrike)', 'Øyen Aas',   'Hytte 1', '2026-12-22', false, 20),
 ('handle', 'Risengrynsgrøt', 'Risgryn',                                    'Stangeland', 'Hytte 1', '2026-12-22', false, 30),
 ('handle', 'Risengrynsgrøt', 'Melk',                                       'Stangeland', 'Hytte 1', '2026-12-22', false, 40),
-('handle', 'Risengrynsgrøt', 'Sukker (R-013)',                             null,         'Hytte 1', '2026-12-22', false, 50),
-('handle', 'Risengrynsgrøt', 'Vanilje (R-013)',                            null,         'Hytte 1', '2026-12-22', false, 60),
+('handle', 'Risengrynsgrøt', 'Sukker',                             null,         'Hytte 1', '2026-12-22', false, 50),
+('handle', 'Risengrynsgrøt', 'Vanilje',                            null,         'Hytte 1', '2026-12-22', false, 60),
 ('handle', 'Vin chaud',      'Hel kanel',                                  'Stangeland', 'Hytte 1', '2026-12-22', false, 70),
 ('handle', 'Vin chaud',      'Muskatnøtt',                                 'Stangeland', 'Hytte 1', '2026-12-22', false, 80),
 ('handle', 'Vin chaud',      'Stjernanis',                                 'Stangeland', 'Hytte 1', '2026-12-22', false, 90),
@@ -39,9 +39,9 @@ insert into public.todos (list, category, title, assignee, cabin, due, done, sor
 ('handle', 'Julemiddag',     'Mandler',                                    null,         'Hytte 1', '2026-12-22', false, 180),
 ('handle', 'Julemiddag',     'Sitron',                                     null,         'Hytte 1', '2026-12-22', false, 190),
 ('handle', 'Julemiddag',     'Parmesan',                                   null,         'Hytte 1', '2026-12-22', false, 200),
-('handle', 'Julemiddag',     'Veggis-alternativ: torsk eller nøttestek (R-012)', 'Nina', 'Hytte 1', '2026-12-22', false, 210),
-('handle', 'Julemiddag',     'Champagne (R-010)',                          null,         'Hytte 1', '2026-12-22', false, 220),
-('handle', 'Julemiddag',     'Dessert (R-011)',                            null,         'Hytte 1', '2026-12-22', false, 230),
+('handle', 'Julemiddag',     'Veggis-alternativ: torsk eller nøttestek', 'Nina', 'Hytte 1', '2026-12-22', false, 210),
+('handle', 'Julemiddag',     'Champagne',                          null,         'Hytte 1', '2026-12-22', false, 220),
+('handle', 'Julemiddag',     'Dessert',                            null,         'Hytte 1', '2026-12-22', false, 230),
 ('handle', 'Frokost og 1. juledag', 'Frokostvarer (glutenfritt brød også)', 'Stangeland', null,     '2026-12-22', false, 240),
 ('handle', 'Frokost og 1. juledag', 'Ekstra brød til ostesmørbrød 25.12.',  'Stangeland', 'Hytte 1', '2026-12-22', false, 250),
 ('handle', 'Frokost og 1. juledag', 'Ekstra ost til ostesmørbrød 25.12.',   'Øyen Aas',   'Hytte 1', '2026-12-22', false, 260),
@@ -53,10 +53,10 @@ insert into public.todos (list, category, title, assignee, cabin, due, done, sor
 ('handle', 'Husholdning',    'Telys og stearinlys',                        null,         null,      null,         false, 320),
 
 -- Oppgaver for deltakerne (fra Oppgaver, T-ID beholdes)
-('oppgaver', null, 'Sjekke kaffemaskin på Hytte 1 med Thor Gjermund (T-013)', 'Nils',    'Hytte 1', '2026-12-18', false, 10),
-('oppgaver', null, 'Ta med juletre sammen med Nils (T-016)',                  'Kristin', 'Hytte 1', '2026-12-22', false, 20),
-('oppgaver', null, 'Kjøpe veggis-alternativ, torsk eller nøttestek (T-017)',  'Nina',    'Hytte 1', '2026-12-22', false, 30),
-('oppgaver', null, 'Fylle inn reiseplan: når du drar, hvordan du reiser og når du er fremme (T-004)', 'Alle', null, '2026-12-18', false, 40),
+('oppgaver', null, 'Sjekke kaffemaskin på Hytte 1 med Thor Gjermund', 'Nils',    'Hytte 1', '2026-12-18', false, 10),
+('oppgaver', null, 'Ta med juletre sammen med Nils',                  'Kristin', 'Hytte 1', '2026-12-22', false, 20),
+('oppgaver', null, 'Kjøpe veggis-alternativ, torsk eller nøttestek',  'Nina',    'Hytte 1', '2026-12-22', false, 30),
+('oppgaver', null, 'Fylle inn reiseplan: når du drar, hvordan du reiser og når du er fremme', 'Alle', null, '2026-12-18', false, 40),
 ('oppgaver', null, 'Si fra om allergier eller kosthold som mangler på Mat-siden', 'Alle', null, '2026-12-18', false, 50),
 
 -- På hytta (fra Program)

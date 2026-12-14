@@ -1,6 +1,6 @@
 # Oppsett av den delte gjøremålslisten (Supabase)
 
-Gjøres én gang, og tar ca. 10 minutter. Se B-016, B-017 og T-019.
+Gjøres én gang, og tar ca. 10 minutter.
 
 ## 1. Lag prosjektet
 
