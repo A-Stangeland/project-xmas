@@ -141,7 +141,7 @@ export default function MyPage({ people, travel, cabins, days }: Props) {
         people={people}
         onlyMine
         allowAdd={false}
-        emptyText="Ingenting på deg her."
+        emptyText="Ingenting på deg eller familien din her."
       />
     </div>
   );

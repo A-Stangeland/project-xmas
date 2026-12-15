@@ -18,16 +18,19 @@ function containsWord(haystack: string, needle: string): boolean {
 /**
  * Gjelder en ansvarlig-tekst denne personen? Treffer på fornavn («Nils», «Aleks og Sunni»,
  * «Familien til Aleks») eller familienavn («Øyen Aas handler inn»). «Alle» treffer alle.
+ * Med `family` (alle personer) treffer også fornavnet til noen i samme familie, så Ole ser
+ * det som står på Aleks eller Nina.
  */
 export function assigneeMatches(
   assignee: string | null | undefined,
   person: Person,
-  { includeAlle = true }: { includeAlle?: boolean } = {},
+  { includeAlle = true, family }: { includeAlle?: boolean; family?: Person[] } = {},
 ): boolean {
   if (!assignee) return false;
   const a = norm(assignee);
   if (includeAlle && containsWord(a, 'alle')) return true;
-  return containsWord(a, norm(person.navn)) || containsWord(a, norm(person.familie));
+  if (containsWord(a, norm(person.navn)) || containsWord(a, norm(person.familie))) return true;
+  return (family ?? []).some((p) => p.familie === person.familie && containsWord(a, norm(p.navn)));
 }
 
 /** Forslag til «ansvarlig»-feltet: alle fornavn, familier og noen faste grupper. */

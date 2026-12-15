@@ -168,12 +168,12 @@ export default function TodoList({
   const visible = useMemo(() => {
     let items = todos.filter((t) => lists.includes(t.list));
     const mineOnly = filter === 'mine' || onlyMine;
-    if (mineOnly) items = person ? items.filter((t) => assigneeMatches(t.assignee, person)) : [];
+    if (mineOnly) items = person ? items.filter((t) => assigneeMatches(t.assignee, person, { family: people })) : [];
     if (filter === 'apne' || hideDone) items = items.filter((t) => !t.done);
     if (dueOnOrBefore) items = items.filter((t) => !t.due || t.due <= dueOnOrBefore);
     items.sort(byOrder);
     return limit ? items.slice(0, limit) : items;
-  }, [todos, filter, person, hideDone, dueOnOrBefore, limit, listsKey, onlyMine]);
+  }, [todos, filter, person, people, hideDone, dueOnOrBefore, limit, listsKey, onlyMine]);
 
   const suggestions = useMemo(() => assigneeSuggestions(people), [people]);
   const categories = useMemo(
