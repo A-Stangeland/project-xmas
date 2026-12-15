@@ -240,6 +240,12 @@ main {
 .hero.compact {
   padding-block: 0.6rem 3.6rem;
 }
+/* Uten ingress blir toppfeltet lavt, og månen i scenen havner bak «Hei, …»-knappen. */
+@media (min-width: 761px) {
+  .hero.no-lede {
+    padding-bottom: 8rem;
+  }
+}
 .hero h1 {
   color: #fff;
   margin: 0;

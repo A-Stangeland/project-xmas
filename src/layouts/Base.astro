@@ -84,7 +84,7 @@ const fullTitle = title === 'Juleplan 2026' ? title : `${title} · Juleplan 2026
           </div>
         </div>
         {(heading || eyebrow) && (
-          <div class:list={['container hero', { compact }]}>
+          <div class:list={['container hero', { compact, 'no-lede': !lede }]}>
             {eyebrow && <p class="eyebrow">{eyebrow}</p>}
             {heading && <h1>{heading}</h1>}
             {lede && <p class="lede" set:html={lede} />}
