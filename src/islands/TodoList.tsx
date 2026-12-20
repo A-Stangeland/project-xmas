@@ -3,6 +3,7 @@ import { isConfigured, LISTS, supabase, type Todo, type TodoList as ListKey } fr
 import { assigneeMatches, assigneeSuggestions, type Person } from '../lib/people';
 import { useMe } from '../lib/me';
 import { shortDate } from '../lib/dates';
+import ImportList from './ImportList';
 
 interface Props {
   /** Hvilke lister som vises, i denne rekkefølgen. */
@@ -42,7 +43,7 @@ export default function TodoList({
 }: Props) {
   const [todos, setTodos] = useState<Todo[]>([]);
   const [state, setState] = useState<'laster' | 'klar' | 'feil' | 'utlogget'>('laster');
-  const [message, setMessage] = useState<string | null>(null);
+  const [message, setMessage] = useState<{ text: string; ok?: boolean } | null>(null);
   const [filter, setFilter] = useState<Filter>(onlyMine ? 'mine' : 'alle');
   const [editing, setEditing] = useState<string | null>(null);
   const [me] = useMe();
@@ -118,8 +119,8 @@ export default function TodoList({
     };
   }, [listsKey]);
 
-  function flash(text: string) {
-    setMessage(text);
+  function flash(text: string, ok = false) {
+    setMessage({ text, ok });
     setTimeout(() => setMessage(null), 4000);
   }
 
@@ -162,6 +163,34 @@ export default function TodoList({
       return false;
     }
     setTodos((t) => [...t.filter((x) => x.id !== data.id), data as Todo]);
+    return true;
+  }
+
+  /** Legg til mange punkter på én gang (import fra fil). */
+  async function addMany(
+    list: ListKey,
+    titles: string[],
+    fields: { category: string | null; assignee: string | null },
+  ) {
+    const sb = supabase();
+    if (!sb || !titles.length) return false;
+    const maxSort = Math.max(0, ...todos.filter((t) => t.list === list).map((t) => t.sort));
+    const rows = titles.map((title, i) => ({
+      ...fields,
+      title,
+      list,
+      sort: maxSort + 10 * (i + 1),
+      created_by: person?.navn ?? null,
+    }));
+    const { data, error } = await sb.from('todos').insert(rows).select();
+    if (error || !data) {
+      flash('Klarte ikke å legge til. Prøv igjen.');
+      return false;
+    }
+    const ids = new Set(data.map((d) => d.id));
+    setTodos((t) => [...t.filter((x) => !ids.has(x.id)), ...(data as Todo[])]);
+    const n = data.length;
+    flash(`La til ${n} ${n === 1 ? 'vare' : 'varer'} i handlelisten.`, true);
     return true;
   }
 
@@ -235,8 +264,8 @@ export default function TodoList({
       )}
 
       {message && (
-        <p class="todo-flash" role="status">
-          {message}
+        <p class={`todo-flash${message.ok ? ' ok' : ''}`} role="status">
+          {message.text}
         </p>
       )}
 
@@ -308,6 +337,14 @@ export default function TodoList({
               ))}
               {allowAdd && (lists.length === 1 || showListHeadings) && (
                 <AddRow list={list} lists={lists} dl={dlId} catDl={catId} onAdd={add} />
+              )}
+              {allowAdd && list === 'handle' && (lists.length === 1 || showListHeadings) && (
+                <ImportList
+                  existing={todos.filter((t) => t.list === list)}
+                  dl={dlId}
+                  catDl={catId}
+                  onImport={(titles, fields) => addMany(list, titles, fields)}
+                />
               )}
             </section>
           );
